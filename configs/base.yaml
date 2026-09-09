@@ -1,0 +1,19 @@
+seed: 42
+
+sampling:
+  original_hz: 200
+  target_hz: 50
+
+window:
+  seconds: 2.0
+  overlap: 0.5
+  label_margin_s: 0.5
+
+data:
+  channels: [ax, ay, az]      # ADXL345, cot 0-2
+  root: data/raw/SisFall_dataset/SisFall_dataset
+  out_dir: data/processed
+
+split:
+  loso_group: SA              # nhom chay LOSO chinh
+  n_val_subjects: 3           # so doi tuong tach lam validation
