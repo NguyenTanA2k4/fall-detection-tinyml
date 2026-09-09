@@ -1,0 +1,23 @@
+# Dữ liệu - không commit
+data/raw/
+data/processed/
+*.npy
+*.npz
+
+# Mô hình
+*.h5
+*.keras
+*.tflite
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Môi trường nhúng
+firmware/build/
+firmware/sdkconfig.old
+
+# Hệ thống
+.vscode/
+Thumbs.db
