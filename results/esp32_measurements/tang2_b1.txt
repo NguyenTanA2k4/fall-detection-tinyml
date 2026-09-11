@@ -1,0 +1,64 @@
+=====================================================
+ THONG TIN THIET BI
+=====================================================
+  Chip            : ESP32-S3, 2 loi, revision 2
+  Tan so CPU      : 160 MHz
+  Heap noi con lai: 205084 byte
+  Heap lon nhat   : 139264 byte
+  PSRAM           : khong bat
+
+  Heap truoc khi cap phat mo hinh: 205084 byte
+
+=====================================================
+ MO HINH: tang2_b1
+=====================================================
+  Kich thuoc tep      : 47240 byte (46.13 KB)
+  Arena cap phat      : 184320 byte (180.00 KB)
+  Arena SU DUNG THAT  : 29532 byte (28.84 KB)   <<< so lieu bao cao
+  Muc su dung arena   : 16.0 %
+
+  Dau vao : kieu 9, so chieu 3, tong 300 phan tu
+            scale = 0.18535462, zero_point = -3
+  Dau ra  : kieu 9, 1 byte
+            scale = 0.00390625, zero_point = -128
+
+  Heap noi con lai sau khi cap phat: 204692 byte
+
+=====================================================
+ KIEM CHUNG BANG GOLDEN VECTORS
+=====================================================
+  Vector     Mong doi     Thiet bi   Chenh lech  Ket qua
+  #0         0.996094     0.996094     0.000000  DAT
+  #1         0.000000     0.000000     0.000000  DAT
+  #2         0.996094     0.996094     0.000000  DAT
+  #3         0.996094     0.996094     0.000000  DAT
+  #4         0.000000     0.000000     0.000000  DAT
+  #5         0.000000     0.000000     0.000000  DAT
+  #6         0.000000     0.000000     0.000000  DAT
+  #7         0.000000     0.000000     0.000000  DAT
+
+  Nguong chap nhan: 0.005859 (1,5 buoc luong tu hoa dau ra)
+  Ket qua: 8/8 vector dat
+
+  -> Chuoi nap mo hinh va luong tu hoa hoat dong DUNG.
+     Co the tin vao cac so lieu do o buoc sau.
+
+=====================================================
+ DO DO TRE SUY LUAN
+=====================================================
+  So lan do        : 200 (bo qua 10 lan dau)
+  Trung binh       : 8537.4 us  (8.537 ms)   <<< so lieu bao cao
+  Nhanh nhat       : 8472 us
+  Cham nhat        : 8599 us
+  Do tan mat       : 1.5 %
+
+  Buoc nhay cua so : 1,0 s
+  Ti le chiem CPU  : 0.8537 % neu chay lien tuc moi cua so
+
+=====================================================
+ TOM TAT DE GHI VAO BAO CAO — tang2_b1
+=====================================================
+  Kich thuoc tep mo hinh : 46.13 KB
+  Arena su dung that     : 28.84 KB
+  Golden vectors         : DAT toan bo
+=====================================================

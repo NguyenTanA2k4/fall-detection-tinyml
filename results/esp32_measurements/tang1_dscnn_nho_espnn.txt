@@ -1,0 +1,71 @@
+
+=====================================================
+ THONG TIN THIET BI
+=====================================================
+  Chip            : ESP32-S3, 2 loi, revision 2
+  Tan so CPU      : 160 MHz
+  Heap noi con lai: 266524 byte
+  Heap lon nhat   : 204800 byte
+  PSRAM           : khong bat
+
+  Heap truoc khi cap phat mo hinh: 266524 byte
+
+=====================================================
+ MO HINH: tang1_dscnn_nho
+=====================================================
+  Kich thuoc tep      : 12784 byte (12.48 KB)
+  Arena cap phat      : 122880 byte (120.00 KB)
+  Arena SU DUNG THAT  : 4892 byte (4.78 KB)   <<< so lieu bao cao
+  Muc su dung arena   : 4.0 %
+
+  Dau vao : kieu 9, so chieu 3, tong 300 phan tu
+            scale = 0.18535462, zero_point = -3
+  Dau ra  : kieu 9, 1 byte
+            scale = 0.00390625, zero_point = -128
+
+  Heap noi con lai sau khi cap phat: 266132 byte
+
+=====================================================
+ KIEM CHUNG BANG GOLDEN VECTORS
+=====================================================
+  Vector     Mong doi     Thiet bi   Chenh lech  Ket qua
+  #0         0.976562     0.976562     0.000000  DAT
+  #1         0.175781     0.195312     0.019532  LECH
+  #2         0.996094     0.996094     0.000000  DAT
+  #3         0.996094     0.996094     0.000000  DAT
+  #4         0.000000     0.000000     0.000000  DAT
+  #5         0.000000     0.000000     0.000000  DAT
+  #6         0.000000     0.000000     0.000000  DAT
+  #7         0.000000     0.000000     0.000000  DAT
+
+  Nguong chap nhan: 0.005859 (1,5 buoc luong tu hoa dau ra)
+  Ket qua: 7/8 vector dat
+
+  -> CANH BAO: co vector lech qua nguong.
+     Nguyen nhan thuong gap:
+       - Nhung nham tep mo hinh khac voi tep sinh golden vector
+       - Sai thu tu byte khi sao chep du lieu dau vao
+       - Toan tu bi thay the do thieu trong op resolver
+
+  Van tiep tuc do do tre, nhung so lieu chi so chat luong
+  KHONG dang tin cho den khi sua xong loi tren.
+
+=====================================================
+ DO DO TRE SUY LUAN
+=====================================================
+  So lan do        : 200 (bo qua 10 lan dau)
+  Trung binh       : 1800.9 us  (1.801 ms)   <<< so lieu bao cao
+  Nhanh nhat       : 1794 us
+  Cham nhat        : 1827 us
+  Do tan mat       : 1.8 %
+
+  Buoc nhay cua so : 1,0 s
+  Ti le chiem CPU  : 0.1801 % neu chay lien tuc moi cua so
+
+=====================================================
+ TOM TAT DE GHI VAO BAO CAO — tang1_dscnn_nho
+=====================================================
+  Kich thuoc tep mo hinh : 12.48 KB
+  Arena su dung that     : 4.78 KB
+  Golden vectors         : CO LECH
+=====================================================
