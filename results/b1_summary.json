@@ -1,0 +1,19 @@
+{
+  "model": "B1",
+  "params": 33953,
+  "size_fp32_kb": 132.6,
+  "n_folds": 23,
+  "seed": 42,
+  "min_sens": 0.95,
+  "batch_size": 256,
+  "epochs": 60,
+  "sensitivity_mean": 0.9564025760392036,
+  "specificity_mean": 0.9966930157830803,
+  "precision_mean": 0.9040421616218453,
+  "f1_mean": 0.9287076181805314,
+  "mcc_mean": 0.9271607835851169,
+  "event_sens_mean": 0.9837681159420292,
+  "sensitivity_std": 0.03746969524615637,
+  "specificity_std": 0.0012423520245991395,
+  "f1_std": 0.022206696456576948
+}

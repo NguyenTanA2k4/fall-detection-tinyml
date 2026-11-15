@@ -1,0 +1,37 @@
+Do ngay 15/11/2026. fall_bench, C THUAN (CONFIG_NN_ANSI_C=y), -Og, 160 MHz.
+Firmware co vTaskDelay(1) giua cac lan chay, NGOAI vung tinh gio (tranh watchdog 5 s).
+Lan chay truoc do (khong co vTaskDelay) bi task_wdt chen vao: TB 73.268,4 us,
+cham nhat 119.485 us, tan mat 64,1 % -> KHONG dung.
+So sanh: tang2_b1.txt (ESP-NN) = 8.537 us, arena 28,84 KB.
+=====================================================
+ MO HINH: tang2_b1
+=====================================================
+  Kich thuoc tep      : 47240 byte (46.13 KB)
+  Arena cap phat      : 122880 byte (120.00 KB)
+  Arena SU DUNG THAT  : 10060 byte (9.82 KB)   <<< so lieu bao cao
+  Muc su dung arena   : 8.2 %
+  Dau vao : kieu 9, so chieu 3, tong 300 phan tu
+            scale = 0.18535462, zero_point = -3
+  Dau ra  : kieu 9, 1 byte
+            scale = 0.00390625, zero_point = -128
+  Heap truoc: 266532 byte | sau khi cap phat: 266140 byte
+=====================================================
+ KIEM CHUNG BANG GOLDEN VECTORS
+=====================================================
+  #0 0.996094 0.996094 0.000000 DAT
+  #1 0.000000 0.000000 0.000000 DAT
+  #2 0.996094 0.996094 0.000000 DAT
+  #3 0.996094 0.996094 0.000000 DAT
+  #4 0.000000 0.000000 0.000000 DAT
+  #5 0.000000 0.000000 0.000000 DAT
+  #6 0.000000 0.000000 0.000000 DAT
+  #7 0.000000 0.000000 0.000000 DAT
+  Nguong 0.005859 | 8/8 vector dat
+=====================================================
+ DO DO TRE SUY LUAN
+=====================================================
+  So lan do  : 200 (bo qua 10 lan dau)
+  Trung binh : 72563.6 us   <<< so lieu bao cao
+  Nhanh nhat : 72551 us | Cham nhat: 72578 us | Do tan mat: 0.0 %
+  Thu vien   : C thuan (ANSI C)
+=====================================================

@@ -1,0 +1,12 @@
+{
+  "model": "B0_threshold",
+  "min_sens": 0.95,
+  "thr_mean": 3.1173913043478274,
+  "sensitivity_mean": 0.9189738061159912,
+  "sensitivity_std": 0.0916956321778336,
+  "specificity_mean": 0.888256878216207,
+  "f1_mean": 0.3471579996990736,
+  "event_sens_mean": 0.9193885249156245,
+  "fa_per_day_elderly": 9437.618759953868,
+  "fa_resolution": 4.744906364984348
+}

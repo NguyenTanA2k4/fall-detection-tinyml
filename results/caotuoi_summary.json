@@ -1,0 +1,127 @@
+{
+  "mo_ta": "Mo hinh trien khai INT8 (deploy/), huan luyen chi tren SA, danh gia tren nhom SE. Dinh nghia su kien chat (delta 1 s, tro 5 s).",
+  "kiem_dinh_SA": [
+    "SA02",
+    "SA16",
+    "SA18"
+  ],
+  "nguong_b0": 3.1173913043478274,
+  "nguong_tang_loc_da_nap": 0.357,
+  "nguong_tang_loc_tinh_lai_tren_kiem_dinh": 0.3671875,
+  "so_cua_so": {
+    "SE06": 2466,
+    "SE06_duong": 78,
+    "ADL_SE": 17237,
+    "tap_am_SE": 18209
+  },
+  "ti_le_kich_hoat": {
+    "SE06": 0.05068937550689376,
+    "ADL_SE": 0.0032488252016012065,
+    "kiem_dinh_SA": 0.04690456880237902
+  },
+  "doi_chieu_ADL_SA_LOSO_float": {
+    "B1": {
+      "canh_bao_sai": 21,
+      "gio": 9.494444444444444,
+      "moi_gio": 2.2118197776477473
+    },
+    "B2": {
+      "canh_bao_sai": 51,
+      "gio": 9.494444444444444,
+      "moi_gio": 5.371562317144529
+    }
+  },
+  "ket_qua": [
+    {
+      "phuong_an": "B0 (nguong SMV)",
+      "SE06_do_nhay_cua_so": 0.679487179478468,
+      "SE06_precision_cua_so": 0.38129496402603386,
+      "SE06_do_nhay_su_kien": 0.68,
+      "SE06_phat_hien": 51,
+      "SE06_bo_sot": 24,
+      "SE06_do_chinh_xac_su_kien": 0.7846153846153846,
+      "SE06_canh_bao_sai": 14,
+      "SE06_canh_bao_sai_moi_gio": 19.236641221374047,
+      "ADL_cua_so": 17237,
+      "ADL_cua_so_bao_sai": 1936,
+      "ADL_ti_le_cua_so_bao_sai": 0.11231652839821314,
+      "ADL_canh_bao_sai": 378,
+      "ADL_gio": 5.002777777777778,
+      "ADL_canh_bao_sai_moi_gio": 75.55802332037756,
+      "tap_am_SE_cua_so_bao_sai": 1989
+    },
+    {
+      "phuong_an": "B1",
+      "SE06_do_nhay_cua_so": 0.8717948717836949,
+      "SE06_precision_cua_so": 0.7999999999905882,
+      "SE06_do_nhay_su_kien": 0.92,
+      "SE06_phat_hien": 69,
+      "SE06_bo_sot": 6,
+      "SE06_do_chinh_xac_su_kien": 0.9452054794520548,
+      "SE06_canh_bao_sai": 4,
+      "SE06_canh_bao_sai_moi_gio": 5.4961832061068705,
+      "ADL_cua_so": 17237,
+      "ADL_cua_so_bao_sai": 6,
+      "ADL_ti_le_cua_so_bao_sai": 0.00034808841445727214,
+      "ADL_canh_bao_sai": 6,
+      "ADL_gio": 5.002777777777778,
+      "ADL_canh_bao_sai_moi_gio": 1.1993337034980565,
+      "tap_am_SE_cua_so_bao_sai": 20
+    },
+    {
+      "phuong_an": "B2",
+      "SE06_do_nhay_cua_so": 0.9743589743464826,
+      "SE06_precision_cua_so": 0.6129032258015088,
+      "SE06_do_nhay_su_kien": 0.9866666666666667,
+      "SE06_phat_hien": 74,
+      "SE06_bo_sot": 1,
+      "SE06_do_chinh_xac_su_kien": 0.9367088607594937,
+      "SE06_canh_bao_sai": 5,
+      "SE06_canh_bao_sai_moi_gio": 6.870229007633588,
+      "ADL_cua_so": 17237,
+      "ADL_cua_so_bao_sai": 170,
+      "ADL_ti_le_cua_so_bao_sai": 0.009862505076289378,
+      "ADL_canh_bao_sai": 77,
+      "ADL_gio": 5.002777777777778,
+      "ADL_canh_bao_sai_moi_gio": 15.391449194891726,
+      "tap_am_SE_cua_so_bao_sai": 214
+    },
+    {
+      "phuong_an": "Phan tang",
+      "SE06_do_nhay_cua_so": 0.8717948717836949,
+      "SE06_precision_cua_so": 0.7999999999905882,
+      "SE06_do_nhay_su_kien": 0.92,
+      "SE06_phat_hien": 69,
+      "SE06_bo_sot": 6,
+      "SE06_do_chinh_xac_su_kien": 0.9452054794520548,
+      "SE06_canh_bao_sai": 4,
+      "SE06_canh_bao_sai_moi_gio": 5.4961832061068705,
+      "ADL_cua_so": 17237,
+      "ADL_cua_so_bao_sai": 6,
+      "ADL_ti_le_cua_so_bao_sai": 0.00034808841445727214,
+      "ADL_canh_bao_sai": 6,
+      "ADL_gio": 5.002777777777778,
+      "ADL_canh_bao_sai_moi_gio": 1.1993337034980565,
+      "tap_am_SE_cua_so_bao_sai": 20
+    },
+    {
+      "phuong_an": "B1 tia co cau truc 0,7",
+      "SE06_do_nhay_cua_so": 0.9487179487057856,
+      "SE06_precision_cua_so": 0.6981132075405838,
+      "SE06_do_nhay_su_kien": 0.9866666666666667,
+      "SE06_phat_hien": 74,
+      "SE06_bo_sot": 1,
+      "SE06_do_chinh_xac_su_kien": 0.925,
+      "SE06_canh_bao_sai": 6,
+      "SE06_canh_bao_sai_moi_gio": 8.244274809160306,
+      "ADL_cua_so": 17237,
+      "ADL_cua_so_bao_sai": 400,
+      "ADL_ti_le_cua_so_bao_sai": 0.023205894297151475,
+      "ADL_canh_bao_sai": 155,
+      "ADL_gio": 5.002777777777778,
+      "ADL_canh_bao_sai_moi_gio": 30.98278734036646,
+      "tap_am_SE_cua_so_bao_sai": 427
+    }
+  ],
+  "thoi_gian_s": 9
+}

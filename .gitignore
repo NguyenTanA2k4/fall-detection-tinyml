@@ -21,3 +21,8 @@ firmware/sdkconfig.old
 # Hệ thống
 .vscode/
 Thumbs.db
+
+deploy/*_model.cc
+deploy/*_model.h
+deploy/golden_vectors.h
+models_out/

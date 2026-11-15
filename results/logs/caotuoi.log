@@ -1,0 +1,82 @@
+Huan luyen (SA): 49,090 cua so | kiem dinh SA ['SA02', 'SA16', 'SA18']: 7,398 cua so
+Nhom SE: 18,287 cua so | khong doi tuong SE nao trong huan luyen: DUNG
+  SE06 (vong rieng)         : 2,466 cua so, 78 duong, 75 lan nga
+  Hoat dong thuong ngay SE  : 17,237 cua so, 893 lan thu, 15 doi tuong
+  Tap am SE (nhu muc 4.3.5) : 18,209 cua so
+Chuan hoa cua ca 4 mo hinh trung khop voi tap huan luyen dung lai
+
+  Suy luan tang2_b1               xong (2s)
+  Suy luan b2_doclap              xong (1s)
+  Suy luan tang1_dscnn_nho        xong (1s)
+  Suy luan tia07_cocautruc        xong (1s)
+
+Nguong tang loc: da nap 0.357 | tinh lai tren kiem dinh SA (muc tieu 0,98) = 0.3672
+
+==========================================================================================
+(1) VONG RIENG SE06 — doi tuong cao tuoi duy nhat co du lieu nga
+==========================================================================================
+             phuong_an  SE06_do_nhay_cua_so  SE06_do_nhay_su_kien  SE06_bo_sot  SE06_do_chinh_xac_su_kien  SE06_canh_bao_sai  SE06_canh_bao_sai_moi_gio
+       B0 (nguong SMV)               0.6795                0.6800           24                     0.7846                 14                    19.2366
+                    B1               0.8718                0.9200            6                     0.9452                  4                     5.4962
+                    B2               0.9744                0.9867            1                     0.9367                  5                     6.8702
+             Phan tang               0.8718                0.9200            6                     0.9452                  4                     5.4962
+B1 tia co cau truc 0,7               0.9487                0.9867            1                     0.9250                  6                     8.2443
+
+==========================================================================================
+(2) CANH BAO SAI TREN HOAT DONG THUONG NGAY CUA 15 DOI TUONG SE
+==========================================================================================
+             phuong_an  ADL_cua_so_bao_sai  ADL_ti_le_cua_so_bao_sai  ADL_canh_bao_sai  ADL_gio  ADL_canh_bao_sai_moi_gio  tap_am_SE_cua_so_bao_sai
+       B0 (nguong SMV)                1936                    0.1123               378   5.0028                   75.5580                      1989
+                    B1                   6                    0.0003                 6   5.0028                    1.1993                        20
+                    B2                 170                    0.0099                77   5.0028                   15.3914                       214
+             Phan tang                   6                    0.0003                 6   5.0028                    1.1993                        20
+B1 tia co cau truc 0,7                 400                    0.0232               155   5.0028                   30.9828                       427
+
+  Doi chieu B0 muc 4.3.5: 1.989 cua so bao sai tren 18,209 cua so am.
+  Ti le kich hoat tang 2 cua phan tang: SE06 5.07 % | ADL nhom SE 0.32 % | kiem dinh SA 4.69 % (LOSO nhom SA: 4,76 %)
+
+--- Doi chieu: canh bao sai tren ADL nhom SA, LOSO 23 vong (mo hinh float) ---
+  B1: 21 canh bao / 9.49 gio = 2.21 moi gio
+  B2: 51 canh bao / 9.49 gio = 5.37 moi gio
+
+--- Canh bao sai theo doi tuong SE (ADL) ---
+doi_tuong  cua_so   gio  B0 (nguong SMV) | canh bao sai  B1 | canh bao sai  B2 | canh bao sai  Phan tang | canh bao sai  B1 tia co cau truc 0,7 | canh bao sai
+     SE01    1417 0.410                              55                  0                  3                         0                                     22
+     SE02     879 0.258                              16                  0                  0                         0                                      6
+     SE03    1134 0.331                              23                  0                 10                         0                                     10
+     SE04    1094 0.320                              34                  0                  0                         0                                     22
+     SE05    1104 0.323                              35                  0                 30                         0                                     33
+     SE06    1416 0.415                              12                  3                  4                         3                                      5
+     SE07    1130 0.330                              25                  1                  5                         1                                      2
+     SE08    1131 0.331                              38                  2                 10                         2                                     32
+     SE09    1130 0.330                              31                  0                  8                         0                                     14
+     SE10    1131 0.331                               6                  0                  0                         0                                      2
+     SE11    1131 0.331                              27                  0                  0                         0                                      2
+     SE12    1129 0.330                              23                  0                  6                         0                                      0
+     SE13    1131 0.331                              17                  0                  0                         0                                      1
+     SE14    1128 0.330                              34                  0                  1                         0                                      0
+     SE15    1152 0.303                               2                  0                  0                         0                                      4
+
+--- Theo ma hoat dong (ADL nhom SE) ---
+ ma  cua_so  ti_le_kich_hoat_tang2  B0 (nguong SMV) | cua so bao sai  B1 | cua so bao sai  B2 | cua so bao sai  Phan tang | cua so bao sai  B1 tia co cau truc 0,7 | cua so bao sai
+D01    1564                 0.0000                                 0                    0                    0                           0                                        0
+D02    1565                 0.0000                                 0                    0                    0                           0                                       44
+D03    1563                 0.0006                               768                    0                   56                           0                                      121
+D04    1375                 0.0007                              1088                    0                   66                           0                                      181
+D05    1799                 0.0011                                 8                    0                    0                           0                                        4
+D06     120                 0.0000                                 4                    0                    0                           0                                        0
+D07     825                 0.0000                                 0                    0                    0                           0                                        0
+D08     825                 0.0000                                 6                    0                    2                           0                                        4
+D09     770                 0.0000                                 0                    0                    1                           0                                        4
+D10     770                 0.0117                                 0                    2                    9                           2                                        8
+D11     817                 0.0049                                36                    0                    6                           0                                        5
+D12     825                 0.0085                                 0                    0                   11                           0                                        6
+D13      55                 0.1091                                 0                    3                    4                           3                                        4
+D14     825                 0.0182                                 0                    0                   10                           0                                        0
+D15     814                 0.0000                                 0                    0                    0                           0                                        0
+D16     815                 0.0000                                 0                    0                    0                           0                                       15
+D17    1800                 0.0061                                 0                    1                    5                           1                                        3
+D18      55                 0.0000                                 8                    0                    0                           0                                        1
+D19      55                 0.0000                                18                    0                    0                           0                                        0
+
+Da luu results/caotuoi_*.csv, caotuoi_summary.json (9s)

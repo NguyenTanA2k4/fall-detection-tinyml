@@ -1,0 +1,19 @@
+Do ngay 15/11/2026. fall_bench, ESP-NN, -Og, 160 MHz.
+Muc dich: kiem tra firmware moi (co vTaskDelay(1) giua cac lan chay, ngoai vung tinh gio)
+cho cung so do voi firmware cu (11/09, tang2_b1.txt: TB 8.537,4 us, 8.472-8.599 us, arena 29.532 byte).
+Ket qua: arena trung khit; do tre +0,77 %, hai khoang min-max chong lan -> khong anh huong dang ke.
+=====================================================
+ MO HINH: tang2_b1
+=====================================================
+  Kich thuoc tep      : 47240 byte (46.13 KB)
+  Arena SU DUNG THAT  : 29532 byte (28.84 KB)
+  Heap truoc: 266524 byte | sau khi cap phat: 266132 byte
+  Golden vectors: 8/8 dat (ca 8 vector chenh lech 0)
+=====================================================
+ DO DO TRE SUY LUAN
+=====================================================
+  So lan do  : 200 (bo qua 10 lan dau)
+  Trung binh : 8603.1 us
+  Nhanh nhat : 8564 us | Cham nhat: 8642 us | Do tan mat: 0.9 %
+  Thu vien   : ESP-NN (toi uu)
+=====================================================

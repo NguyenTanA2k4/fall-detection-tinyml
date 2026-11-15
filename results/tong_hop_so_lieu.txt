@@ -1,0 +1,200 @@
+==============================================================================
+BASELINE — tu cac tep *_evv2_summary.json
+==============================================================================
+
+--- B1 (results\b1_bs256_s42_fixthr0.5_evv2_summary.json) ---
+  model                      = B1
+  params                     = 33953
+  size_fp32_kb               = 132.6000
+  size_int8_kb_est           = 33.2000
+  n_folds                    = 23
+  seed                       = 42
+  batch_size                 = 256
+  epochs                     = 60
+  threshold_mode             = fixed
+  fixed_thr                  = 0.5000
+  event_delta_s              = 1.0000
+  event_refractory_s         = 5.0000
+  runtime_s                  = 2518
+  sensitivity_mean           = 0.9676
+  specificity_mean           = 0.9952
+  precision_mean             = 0.8700
+  f1_mean                    = 0.9150
+  mcc_mean                   = 0.9141
+  event_recall_mean          = 0.9861
+  event_precision_mean       = 0.9842
+  event_f1_mean              = 0.9849
+  fa_per_hour_mean           = 1.6728
+  event_sens_old_mean        = 0.9896
+  thr_mean                   = 0.5000
+  sensitivity_std            = 0.0303
+  specificity_std            = 0.0021
+  precision_std              = 0.0498
+  f1_std                     = 0.0285
+  event_recall_std           = 0.0218
+  event_precision_std        = 0.0203
+  total_events               = 1723
+  total_detected             = 1699
+  total_missed               = 24
+  total_false_alarms         = 28
+  total_recorded_hours       = 16.6722
+
+--- B2 (results\b2_bs256_s42_fixthr0.5_evv2_summary.json) ---
+  model                      = B2
+  params                     = 2369
+  size_fp32_kb               = 9.3000
+  size_int8_kb_est           = 2.3000
+  n_folds                    = 23
+  seed                       = 42
+  batch_size                 = 256
+  epochs                     = 60
+  threshold_mode             = fixed
+  fixed_thr                  = 0.5000
+  event_delta_s              = 1.0000
+  event_refractory_s         = 5.0000
+  runtime_s                  = 2674
+  sensitivity_mean           = 0.9814
+  specificity_mean           = 0.9872
+  precision_mean             = 0.7161
+  f1_mean                    = 0.8266
+  mcc_mean                   = 0.8318
+  event_recall_mean          = 0.9925
+  event_precision_mean       = 0.9656
+  event_f1_mean              = 0.9786
+  fa_per_hour_mean           = 3.7699
+  event_sens_old_mean        = 0.9954
+  thr_mean                   = 0.5000
+  sensitivity_std            = 0.0236
+  specificity_std            = 0.0040
+  precision_std              = 0.0568
+  f1_std                     = 0.0400
+  event_recall_std           = 0.0126
+  event_precision_std        = 0.0352
+  total_events               = 1723
+  total_detected             = 1710
+  total_missed               = 13
+  total_false_alarms         = 63
+  total_recorded_hours       = 16.6722
+
+==============================================================================
+KIEN TRUC PHAN TANG — tu cac tep cascade_v2_*
+==============================================================================
+
+--- Tang loc: dscnn_nho ---
+                 activation_rate  tier1_sens_test  win_sens  win_prec  event_recall  event_precision  fa_per_hour     cost_avg  cost_lientuc
+target_sens_val                                                                                                                             
+0.9000                    0.0364           0.9017    0.8903    0.8943        0.9188           0.9908       0.8961   51078.6091     1074080.0
+0.9500                    0.0412           0.9557    0.9443    0.8819        0.9687           0.9892       1.1351   56250.1655     1074080.0
+0.9800                    0.0476           0.9800    0.9636    0.8716        0.9832           0.9859       1.4936   63173.4174     1074080.0
+0.9900                    0.0627           0.9863    0.9670    0.8672        0.9867           0.9842       1.6728   79411.6179     1074080.0
+0.9990                    0.4115           0.9971    0.9734    0.8661        0.9913           0.9837       1.7325  453972.1540     1074080.0
+0.9999                    0.4187           0.9983    0.9734    0.8656        0.9913           0.9837       1.7325  461717.4680     1074080.0
+
+--- Tang loc: nguong ---
+                 activation_rate  tier1_sens_test  win_sens  win_prec  event_recall  event_precision  fa_per_hour     cost_avg  cost_lientuc
+target_sens_val                                                                                                                             
+0.9000                    0.1014           0.8367    0.8180    0.8829        0.8307           0.9948       0.3584  109208.0548     1074080.0
+0.9500                    0.1358           0.9155    0.8957    0.8787        0.9090           0.9935       0.5377  146160.4349     1074080.0
+0.9800                    0.1736           0.9639    0.9412    0.8742        0.9571           0.9919       0.7766  186781.3227     1074080.0
+0.9900                    0.1932           0.9824    0.9586    0.8721        0.9757           0.9918       0.8364  207760.5273     1074080.0
+0.9990                    0.2066           0.9932    0.9688    0.8706        0.9861           0.9898       1.0753  222164.8913     1074080.0
+0.9999                    0.2083           0.9932    0.9688    0.8706        0.9861           0.9898       1.0753  224077.5637     1074080.0
+
+==============================================================================
+TIA — tu cac tep prune_*
+==============================================================================
+
+--- results\prune_r0.3_f3_s42_agg.csv ---
+           variant  params  sparsity  size_kb  arena_kb   sens   spec   prec     f1  event_sens
+               goc 33953.0       0.0    46.13     85.66 0.9514 0.9948 0.8554 0.9002      0.9867
+tia_khong_cau_truc 33953.0       0.3    46.13     85.66 0.9293 0.9964 0.8912 0.9090      0.9644
+   tia_co_cau_truc 17358.0       0.0    28.96     54.20 0.9426 0.9937 0.8300 0.8812      0.9911
+
+--- results\prune_r0.5_f1_s42_agg.csv ---
+           variant  params  sparsity  size_kb  arena_kb   sens   spec   prec     f1  event_sens
+               goc 33953.0       0.0    46.13     85.66 0.9200 0.9971 0.9079 0.9139      0.9600
+tia_khong_cau_truc 33953.0       0.5    46.13     85.66 0.9333 0.9967 0.8974 0.9150      0.9733
+   tia_co_cau_truc  9329.0       0.0    20.38     36.49 0.9200 0.9929 0.8023 0.8571      1.0000
+
+--- results\prune_r0.5_f3_s42_agg.csv ---
+           variant  params  sparsity  size_kb  arena_kb   sens   spec   prec     f1  event_sens
+               goc 33953.0       0.0    46.13     85.66 0.9470 0.9948 0.8547 0.8978      0.9911
+tia_khong_cau_truc 33953.0       0.5    46.13     85.66 0.9382 0.9957 0.8727 0.9041      0.9867
+   tia_co_cau_truc  9329.0       0.0    20.38     36.49 0.9382 0.9929 0.8098 0.8681      0.9911
+
+--- results\prune_r0.7_f23_s42_agg.csv ---
+           variant  params  sparsity  size_kb  arena_kb   sens   spec   prec     f1  event_sens
+               goc 33953.0       0.0    46.13     85.66 0.9722 0.9951 0.8659 0.9150      0.9948
+tia_khong_cau_truc 33953.0       0.7    46.13     85.66 0.9779 0.9958 0.8840 0.9281      0.9971
+   tia_co_cau_truc  3770.0       0.0    14.20     21.20 0.9767 0.9910 0.7797 0.8662      0.9971
+
+--- results\prune_r0.7_f3_s42_agg.csv ---
+           variant  params  sparsity  size_kb  arena_kb  sens   spec   prec     f1  event_sens
+               goc 33953.0       0.0    46.13     85.66 0.947 0.9944 0.8451 0.8925      0.9956
+tia_khong_cau_truc 33953.0       0.7    46.13     85.66 0.947 0.9953 0.8647 0.9034      0.9867
+   tia_co_cau_truc  3770.0       0.0    14.20     21.20 0.947 0.9922 0.7948 0.8637      0.9956
+
+--- results\prune_r0.85_f3_s42_agg.csv ---
+           variant  params  sparsity  size_kb  arena_kb   sens   spec   prec     f1  event_sens
+               goc 33953.0      0.00    46.13     85.66 0.9470 0.9958 0.8798 0.9111      0.9867
+tia_khong_cau_truc 33953.0      0.85    46.13     85.66 0.9558 0.9925 0.8019 0.8715      0.9911
+   tia_co_cau_truc  1310.0      0.00    11.26     11.39 0.9647 0.9855 0.6817 0.7978      0.9956
+
+==============================================================================
+LUONG TU HOA — tu cac tep quant_*_agg.csv
+==============================================================================
+
+--- results\quant_b1_f23_s42_agg.csv ---
+     variant  size_kb  arena_kb   sens  sens_sd   spec   prec     f1  event_sens
+  fp32_keras   132.63       NaN 0.9694   0.0259 0.9952 0.8691 0.9155      0.9913
+ fp32_tflite   138.84    392.93 0.9694   0.0259 0.9952 0.8691 0.9155      0.9913
+dynamic_int8    44.46    215.84 0.9699   0.0244 0.9952 0.8686 0.9155      0.9925
+   full_int8    46.13     85.66 0.9716   0.0238 0.9951 0.8659 0.9147      0.9936
+
+--- results\quant_b1_f5_s42_agg.csv ---
+     variant  size_kb  arena_kb   sens  sens_sd   spec   prec     f1  event_sens
+  fp32_keras   132.63       NaN 0.9632    0.022 0.9953 0.8690 0.9131      0.9973
+ fp32_tflite   138.84    392.93 0.9632    0.022 0.9953 0.8690 0.9131      0.9973
+dynamic_int8    44.46    215.84 0.9632    0.022 0.9954 0.8712 0.9143      0.9973
+   full_int8    46.13     85.66 0.9632    0.022 0.9953 0.8693 0.9132      0.9973
+
+--- results\quant_b2_f23_s42_agg.csv ---
+     variant  size_kb  arena_kb   sens  sens_sd   spec   prec     f1  event_sens
+  fp32_keras     9.25       NaN 0.9814   0.0236 0.9872 0.7161 0.8266      0.9954
+ fp32_tflite    17.44     92.99 0.9814   0.0236 0.9872 0.7161 0.8266      0.9954
+dynamic_int8    14.87     90.22 0.9814   0.0236 0.9872 0.7157 0.8263      0.9954
+   full_int8    15.61     23.51 0.9837   0.0234 0.9863 0.7030 0.8186      0.9965
+
+--- results\quant_b2_f5_s42_agg.csv ---
+     variant  size_kb  arena_kb   sens  sens_sd   spec   prec     f1  event_sens
+  fp32_keras     9.25       NaN 0.9711   0.0174 0.9875 0.7166 0.8237      0.9973
+ fp32_tflite    17.44     92.99 0.9711   0.0174 0.9875 0.7166 0.8237      0.9973
+dynamic_int8    14.87     90.22 0.9711   0.0174 0.9873 0.7127 0.8210      0.9973
+   full_int8    15.61     23.51 0.9711   0.0174 0.9861 0.6942 0.8087      0.9973
+
+==============================================================================
+NHOM CAO TUOI — tu results/caotuoi_summary.json (run_caotuoi.py)
+==============================================================================
+  kiem_dinh_SA                             = ['SA02', 'SA16', 'SA18']
+  nguong_b0                                = 3.1173913043478274
+  nguong_tang_loc_da_nap                   = 0.357
+  nguong_tang_loc_tinh_lai_tren_kiem_dinh  = 0.3671875
+  so_cua_so                                = {'SE06': 2466, 'SE06_duong': 78, 'ADL_SE': 17237, 'tap_am_SE': 18209}
+  ti_le_kich_hoat                          = {'SE06': 0.05068937550689376, 'ADL_SE': 0.0032488252016012065, 'kiem_dinh_SA': 0.04690456880237902}
+  doi_chieu_ADL_SA_LOSO_float              = {'B1': {'canh_bao_sai': 21, 'gio': 9.494444444444444, 'moi_gio': 2.2118197776477473}, 'B2': {'canh_bao_sai': 51, 'gio': 9.494444444444444, 'moi_gio': 5.371562317144529}}
+phuong_an                  B0 (nguong SMV)          B1          B2   Phan tang  B1 tia co cau truc 0,7
+SE06_do_nhay_cua_so                 0.6795      0.8718      0.9744      0.8718                  0.9487
+SE06_precision_cua_so               0.3813      0.8000      0.6129      0.8000                  0.6981
+SE06_do_nhay_su_kien                0.6800      0.9200      0.9867      0.9200                  0.9867
+SE06_phat_hien                     51.0000     69.0000     74.0000     69.0000                 74.0000
+SE06_bo_sot                        24.0000      6.0000      1.0000      6.0000                  1.0000
+SE06_do_chinh_xac_su_kien           0.7846      0.9452      0.9367      0.9452                  0.9250
+SE06_canh_bao_sai                  14.0000      4.0000      5.0000      4.0000                  6.0000
+SE06_canh_bao_sai_moi_gio          19.2366      5.4962      6.8702      5.4962                  8.2443
+ADL_cua_so                      17237.0000  17237.0000  17237.0000  17237.0000              17237.0000
+ADL_cua_so_bao_sai               1936.0000      6.0000    170.0000      6.0000                400.0000
+ADL_ti_le_cua_so_bao_sai            0.1123      0.0003      0.0099      0.0003                  0.0232
+ADL_canh_bao_sai                  378.0000      6.0000     77.0000      6.0000                155.0000
+ADL_gio                             5.0028      5.0028      5.0028      5.0028                  5.0028
+ADL_canh_bao_sai_moi_gio           75.5580      1.1993     15.3914      1.1993                 30.9828
+tap_am_SE_cua_so_bao_sai         1989.0000     20.0000    214.0000     20.0000                427.0000

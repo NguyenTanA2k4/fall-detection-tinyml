@@ -1,0 +1,41 @@
+{
+  "ten": "tia07_khongcautruc",
+  "vai_tro": "Tia theo phan tu: trong so ve 0 nhung tensor van day.",
+  "so_tham_so": 33953,
+  "ti_le_trong_so_bang_0": 0.7,
+  "kich_thuoc_tep_byte": 47240,
+  "kich_thuoc_tep_kb": 46.13,
+  "arena_uoc_luong_kb": 85.66,
+  "chuan_hoa": {
+    "mean": [
+      -0.009009198285639286,
+      -0.6620462536811829,
+      -0.1027926430106163
+    ],
+    "std": [
+      0.4394087493419647,
+      0.6059525012969971,
+      0.49255862832069397
+    ]
+  },
+  "luong_tu_hoa": {
+    "input_dtype": "int8",
+    "input_shape": [
+      1,
+      100,
+      3
+    ],
+    "input_scale": 0.18535462021827698,
+    "input_zero_point": -3,
+    "output_dtype": "int8",
+    "output_scale": 0.00390625,
+    "output_zero_point": -128
+  },
+  "nguong_goi_y": 0.5,
+  "kiem_tra_tren_tap_kiem_dinh": {
+    "sensitivity": 0.9784,
+    "specificity": 0.9962,
+    "precision": 0.8937
+  },
+  "canh_bao": "Huan luyen tren TOAN BO nhom SA de trien khai; chi so chat luong lay tu LOSO (chuong 4)."
+}

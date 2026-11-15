@@ -1,0 +1,1411 @@
+# Phan tang, tang loc DS-CNN nho, 23 vong â€” so lieu chinh cho H1
+# C:\Users\admin\miniconda3\envs\fall\python.exe run_cascade.py --folds 23 --tier1 dscnn_nho --tier2_full
+# Bat dau: 2026-09-11 21:27:46
+
+2026-09-11 21:27:49.449356: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\admin\miniconda3\envs\fall\lib\site-packages\keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From C:\Users\admin\miniconda3\envs\fall\lib\site-packages\keras\src\backend.py:1398: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+2026-09-11 21:28:05.747977: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:From C:\Users\admin\miniconda3\envs\fall\lib\site-packages\keras\src\backend.py:6642: The name tf.nn.max_pool is deprecated. Please use tf.nn.max_pool2d instead.
+
+WARNING:tensorflow:From C:\Users\admin\miniconda3\envs\fall\lib\site-packages\keras\src\utils\tf_utils.py:492: The name tf.ragged.RaggedTensorValue is deprecated. Please use tf.compat.v1.ragged.RaggedTensorValue instead.
+
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 21:29:56.402386: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 21:29:56.402422: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 21:29:56.404905: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpaf41t08y
+2026-09-11 21:29:56.411683: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 21:29:56.411743: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpaf41t08y
+2026-09-11 21:29:56.428202: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:388] MLIR V1 optimization pass is not enabled
+2026-09-11 21:29:56.431492: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 21:29:56.585387: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpaf41t08y
+2026-09-11 21:29:56.630169: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 224861 microseconds.
+2026-09-11 21:29:56.714887: I tensorflow/compiler/mlir/tensorflow/utils/dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 21:32:06.498663: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 21:32:06.498773: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 21:32:06.499512: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpz7wd4yfb
+2026-09-11 21:32:06.504583: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 21:32:06.504620: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpz7wd4yfb
+2026-09-11 21:32:06.517305: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 21:32:06.647159: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpz7wd4yfb
+2026-09-11 21:32:06.681105: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 181581 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 21:33:45.499915: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 21:33:45.499952: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 21:33:45.500675: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpb81xkimd
+2026-09-11 21:33:45.506277: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 21:33:45.506308: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpb81xkimd
+2026-09-11 21:33:45.517156: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 21:33:45.646642: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpb81xkimd
+2026-09-11 21:33:45.682890: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 182202 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 21:36:23.379997: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 21:36:23.380032: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 21:36:23.380820: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp6v_98elw
+2026-09-11 21:36:23.385889: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 21:36:23.385918: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp6v_98elw
+2026-09-11 21:36:23.397442: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 21:36:23.527167: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp6v_98elw
+2026-09-11 21:36:23.563176: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 182344 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 21:37:52.787914: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 21:37:52.787949: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 21:37:52.788698: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpg9tdgj32
+2026-09-11 21:37:52.793095: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 21:37:52.793123: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpg9tdgj32
+2026-09-11 21:37:52.804903: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 21:37:52.927136: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpg9tdgj32
+2026-09-11 21:37:52.960146: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 171439 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 21:40:40.770765: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 21:40:40.770797: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 21:40:40.771550: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp39e1btxw
+2026-09-11 21:40:40.776174: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 21:40:40.776204: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp39e1btxw
+2026-09-11 21:40:40.787287: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 21:40:40.982192: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp39e1btxw
+2026-09-11 21:40:41.015469: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 243910 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 21:42:14.621732: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 21:42:14.621765: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 21:42:14.622464: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp_jxe9ea7
+2026-09-11 21:42:14.628310: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 21:42:14.628339: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp_jxe9ea7
+2026-09-11 21:42:14.639690: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 21:42:14.762656: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp_jxe9ea7
+2026-09-11 21:42:14.796253: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 173782 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 21:44:45.340911: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 21:44:45.340944: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 21:44:45.341632: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpjifz_3mw
+2026-09-11 21:44:45.347946: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 21:44:45.347984: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpjifz_3mw
+2026-09-11 21:44:45.362601: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 21:44:45.486218: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpjifz_3mw
+2026-09-11 21:44:45.518382: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 176740 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 21:47:02.692937: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 21:47:02.692980: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 21:47:02.693974: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp95oj7y56
+2026-09-11 21:47:02.700584: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 21:47:02.700619: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp95oj7y56
+2026-09-11 21:47:02.712782: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 21:47:02.837441: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp95oj7y56
+2026-09-11 21:47:02.893736: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 199749 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 21:48:55.585131: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 21:48:55.585170: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 21:48:55.585892: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp95td7t9o
+2026-09-11 21:48:55.589975: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 21:48:55.590004: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp95td7t9o
+2026-09-11 21:48:55.599819: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 21:48:55.718526: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp95td7t9o
+2026-09-11 21:48:55.751663: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 165762 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 21:50:45.052534: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 21:50:45.052584: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 21:50:45.053285: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp6zvr_64v
+2026-09-11 21:50:45.058275: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 21:50:45.058304: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp6zvr_64v
+2026-09-11 21:50:45.070475: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 21:50:45.193896: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp6zvr_64v
+2026-09-11 21:50:45.228799: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 175502 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 21:54:54.216324: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 21:54:54.216372: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 21:54:54.217108: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp9faz7gj6
+2026-09-11 21:54:54.221113: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 21:54:54.221143: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp9faz7gj6
+2026-09-11 21:54:54.232662: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 21:54:54.369780: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp9faz7gj6
+2026-09-11 21:54:54.405303: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 188180 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 21:56:48.928115: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 21:56:48.928156: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 21:56:48.928922: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp9d7yfjph
+2026-09-11 21:56:48.933796: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 21:56:48.933828: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp9d7yfjph
+2026-09-11 21:56:48.945342: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 21:56:49.080729: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp9d7yfjph
+2026-09-11 21:56:49.121651: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 192718 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 21:59:47.575398: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 21:59:47.575433: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 21:59:47.576106: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpeas4bv8y
+2026-09-11 21:59:47.580508: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 21:59:47.580543: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpeas4bv8y
+2026-09-11 21:59:47.590554: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 21:59:47.713284: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpeas4bv8y
+2026-09-11 21:59:47.748202: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 172084 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:00:48.877132: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:00:48.877166: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:00:48.877926: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp06uh_v_n
+2026-09-11 22:00:48.881935: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:00:48.881964: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp06uh_v_n
+2026-09-11 22:00:48.891923: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:00:49.011731: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp06uh_v_n
+2026-09-11 22:00:49.045792: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 167858 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:02:44.247541: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:02:44.247582: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:02:44.248373: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp0wad9gai
+2026-09-11 22:02:44.253521: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:02:44.253554: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp0wad9gai
+2026-09-11 22:02:44.265883: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:02:44.405122: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp0wad9gai
+2026-09-11 22:02:44.441526: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 193141 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:04:23.150192: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:04:23.150290: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:04:23.151245: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp1z8b49i0
+2026-09-11 22:04:23.155877: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:04:23.155907: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp1z8b49i0
+2026-09-11 22:04:23.165444: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:04:23.293512: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp1z8b49i0
+2026-09-11 22:04:23.327918: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 176664 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:06:23.892644: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:06:23.892678: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:06:23.893407: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpimd71ooa
+2026-09-11 22:06:23.899011: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:06:23.899041: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpimd71ooa
+2026-09-11 22:06:23.909536: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:06:24.034048: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpimd71ooa
+2026-09-11 22:06:24.070394: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 176976 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:07:59.061309: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:07:59.061346: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:07:59.062022: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp1e2ybuv4
+2026-09-11 22:07:59.067530: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:07:59.067565: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp1e2ybuv4
+2026-09-11 22:07:59.078807: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:07:59.205935: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp1e2ybuv4
+2026-09-11 22:07:59.240246: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 178214 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:10:07.287064: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:10:07.287099: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:10:07.287933: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmppa2x47q5
+2026-09-11 22:10:07.291888: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:10:07.291918: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmppa2x47q5
+2026-09-11 22:10:07.302244: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:10:07.434721: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmppa2x47q5
+2026-09-11 22:10:07.478315: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 190368 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:11:44.449292: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:11:44.449329: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:11:44.449997: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp13zyqgd2
+2026-09-11 22:11:44.454298: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:11:44.454326: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp13zyqgd2
+2026-09-11 22:11:44.466470: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:11:44.593193: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp13zyqgd2
+2026-09-11 22:11:44.634707: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 184701 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:14:35.431193: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:14:35.431249: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:14:35.432308: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpm07c9ka5
+2026-09-11 22:14:35.436461: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:14:35.436508: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpm07c9ka5
+2026-09-11 22:14:35.446146: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:14:35.572091: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpm07c9ka5
+2026-09-11 22:14:35.607091: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 174773 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:16:09.136463: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:16:09.136500: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:16:09.137316: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp_timsfxm
+2026-09-11 22:16:09.142515: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:16:09.142552: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp_timsfxm
+2026-09-11 22:16:09.159776: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:16:09.329460: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp_timsfxm
+2026-09-11 22:16:09.371435: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 234108 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:18:11.165059: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:18:11.165100: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:18:11.165904: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpvnw1y4kb
+2026-09-11 22:18:11.170214: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:18:11.170246: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpvnw1y4kb
+2026-09-11 22:18:11.181800: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:18:11.304756: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpvnw1y4kb
+2026-09-11 22:18:11.338977: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 173060 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:19:41.619631: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:19:41.619667: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:19:41.620389: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp988zmjn5
+2026-09-11 22:19:41.624484: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:19:41.624513: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp988zmjn5
+2026-09-11 22:19:41.634199: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:19:41.757623: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp988zmjn5
+2026-09-11 22:19:41.795267: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 174863 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:21:50.119860: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:21:50.119900: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:21:50.120621: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpbuymqdgm
+2026-09-11 22:21:50.125256: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:21:50.125287: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpbuymqdgm
+2026-09-11 22:21:50.136784: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:21:50.262012: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpbuymqdgm
+2026-09-11 22:21:50.301335: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 180698 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:23:18.611061: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:23:18.611097: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:23:18.611886: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpf5fhmb6w
+2026-09-11 22:23:18.616606: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:23:18.616635: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpf5fhmb6w
+2026-09-11 22:23:18.628577: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:23:18.754382: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpf5fhmb6w
+2026-09-11 22:23:18.786905: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 175007 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:25:33.716403: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:25:33.716438: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:25:33.717164: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpi05vlodr
+2026-09-11 22:25:33.722140: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:25:33.722169: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpi05vlodr
+2026-09-11 22:25:33.734111: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:25:33.852814: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpi05vlodr
+2026-09-11 22:25:33.887525: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 170353 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:27:07.019149: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:27:07.019183: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:27:07.019863: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpfut6yo14
+2026-09-11 22:27:07.024524: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:27:07.024554: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpfut6yo14
+2026-09-11 22:27:07.035209: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:27:07.164648: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpfut6yo14
+2026-09-11 22:27:07.199085: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 179213 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:29:56.776350: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:29:56.776383: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:29:56.777109: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpj580q0we
+2026-09-11 22:29:56.782735: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:29:56.782772: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpj580q0we
+2026-09-11 22:29:56.793125: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:29:56.918916: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpj580q0we
+2026-09-11 22:29:56.953906: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 176789 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:31:26.642688: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:31:26.642725: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:31:26.643414: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpwqxz91xa
+2026-09-11 22:31:26.648924: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:31:26.648964: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpwqxz91xa
+2026-09-11 22:31:26.660360: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:31:26.784366: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpwqxz91xa
+2026-09-11 22:31:26.819085: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 175659 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:34:20.153638: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:34:20.153672: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:34:20.154361: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp7ecplgz_
+2026-09-11 22:34:20.159939: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:34:20.159968: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp7ecplgz_
+2026-09-11 22:34:20.169088: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:34:20.290729: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp7ecplgz_
+2026-09-11 22:34:20.323785: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 169415 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:35:42.661347: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:35:42.661380: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:35:42.662385: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp92tt5pei
+2026-09-11 22:35:42.667519: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:35:42.667548: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp92tt5pei
+2026-09-11 22:35:42.679916: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:35:42.795866: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp92tt5pei
+2026-09-11 22:35:42.829218: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 166828 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:37:52.134992: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:37:52.135024: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:37:52.135751: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp1pmhpfbq
+2026-09-11 22:37:52.140456: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:37:52.140485: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp1pmhpfbq
+2026-09-11 22:37:52.153310: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:37:52.275435: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp1pmhpfbq
+2026-09-11 22:37:52.310646: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 174887 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:39:40.618699: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:39:40.618743: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:39:40.619574: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpnyl8p9n4
+2026-09-11 22:39:40.624478: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:39:40.624512: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpnyl8p9n4
+2026-09-11 22:39:40.634174: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:39:40.754952: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpnyl8p9n4
+2026-09-11 22:39:40.789929: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 170344 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:41:58.812061: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:41:58.812092: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:41:58.812873: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpk87rgnk7
+2026-09-11 22:41:58.817528: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:41:58.817556: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpk87rgnk7
+2026-09-11 22:41:58.829263: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:41:58.953174: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpk87rgnk7
+2026-09-11 22:41:58.989153: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 176274 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:43:55.585506: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:43:55.585540: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:43:55.586228: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpggga9z0o
+2026-09-11 22:43:55.590713: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:43:55.590742: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpggga9z0o
+2026-09-11 22:43:55.601168: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:43:55.718005: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpggga9z0o
+2026-09-11 22:43:55.752752: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 166512 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:46:08.858981: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:46:08.859015: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:46:08.860152: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp5laydr0s
+2026-09-11 22:46:08.865072: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:46:08.865100: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp5laydr0s
+2026-09-11 22:46:08.875246: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:46:08.991944: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp5laydr0s
+2026-09-11 22:46:09.023818: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 163656 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:48:21.365566: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:48:21.365601: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:48:21.366366: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp1c7rm2dy
+2026-09-11 22:48:21.372462: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:48:21.372499: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp1c7rm2dy
+2026-09-11 22:48:21.387472: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:48:21.518108: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp1c7rm2dy
+2026-09-11 22:48:21.554788: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 188420 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:51:44.921239: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:51:44.921278: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:51:44.922109: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp745ine9u
+2026-09-11 22:51:44.929611: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:51:44.929648: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp745ine9u
+2026-09-11 22:51:44.941304: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:51:45.068615: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp745ine9u
+2026-09-11 22:51:45.106899: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 184777 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:53:28.385151: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:53:28.385190: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:53:28.385961: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpt5yy2npo
+2026-09-11 22:53:28.390014: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:53:28.390044: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpt5yy2npo
+2026-09-11 22:53:28.400059: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:53:28.552776: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpt5yy2npo
+2026-09-11 22:53:28.594190: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 208220 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:55:59.662332: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:55:59.662367: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:55:59.663009: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmplljqhgv5
+2026-09-11 22:55:59.667612: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:55:59.667642: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmplljqhgv5
+2026-09-11 22:55:59.677071: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:55:59.801591: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmplljqhgv5
+2026-09-11 22:55:59.836313: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 173293 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 22:57:39.861001: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 22:57:39.861037: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 22:57:39.861761: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmp5s6oim4m
+2026-09-11 22:57:39.868044: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 22:57:39.868079: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmp5s6oim4m
+2026-09-11 22:57:39.879720: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 22:57:39.996753: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmp5s6oim4m
+2026-09-11 22:57:40.031223: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 169454 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 23:00:18.265562: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 23:00:18.265599: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 23:00:18.266305: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpycep7ut6
+2026-09-11 23:00:18.270629: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 23:00:18.270657: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpycep7ut6
+2026-09-11 23:00:18.281274: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 23:00:18.404718: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpycep7ut6
+2026-09-11 23:00:18.437840: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 171526 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 23:01:46.096167: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 23:01:46.096201: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 23:01:46.096984: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpftej7exi
+2026-09-11 23:01:46.102056: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 23:01:46.102085: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpftej7exi
+2026-09-11 23:01:46.114194: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 23:01:46.242378: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpftej7exi
+2026-09-11 23:01:46.276454: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 179457 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 20, Total Ops 46, % non-converted = 43.48 %
+ * 20 ARITH ops
+
+- arith.constant:   20 occurrences  (f32: 12, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 2)
+  (f32: 6)
+  (f32: 1)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+C:\Users\admin\miniconda3\envs\fall\lib\site-packages\tensorflow\lite\python\convert.py:953: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+2026-09-11 23:04:29.685872: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:378] Ignored output_format.
+2026-09-11 23:04:29.685905: W tensorflow/compiler/mlir/lite/python/tf_tfl_flatbuffer_helpers.cc:381] Ignored drop_control_dependency.
+2026-09-11 23:04:29.686558: I tensorflow/cc/saved_model/reader.cc:83] Reading SavedModel from: C:\Users\admin\AppData\Local\Temp\tmpqktait2v
+2026-09-11 23:04:29.691101: I tensorflow/cc/saved_model/reader.cc:51] Reading meta graph with tags { serve }
+2026-09-11 23:04:29.691129: I tensorflow/cc/saved_model/reader.cc:146] Reading SavedModel debug info (if present) from: C:\Users\admin\AppData\Local\Temp\tmpqktait2v
+2026-09-11 23:04:29.702766: I tensorflow/cc/saved_model/loader.cc:233] Restoring SavedModel bundle.
+2026-09-11 23:04:29.823302: I tensorflow/cc/saved_model/loader.cc:217] Running initialization op on SavedModel bundle at path: C:\Users\admin\AppData\Local\Temp\tmpqktait2v
+2026-09-11 23:04:29.859081: I tensorflow/cc/saved_model/loader.cc:316] SavedModel load for tags { serve }; Status: success: OK. Took 172510 microseconds.
+Summary on the non-converted ops:
+---------------------------------
+ * Accepted dialects: tfl, builtin, func
+ * Non-Converted Ops: 18, Total Ops 43, % non-converted = 41.86 %
+ * 18 ARITH ops
+
+- arith.constant:   18 occurrences  (f32: 10, i32: 8)
+
+
+
+  (f32: 3)
+  (f32: 6)
+  (f32: 2)
+  (f32: 1)
+  (f32: 3)
+  (f32: 1)
+  (f32: 6)
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+
+Che do: tang 2 huan luyen tren TOAN BO du lieu
+
+    [SA01/dscnn_nho] calib = 0.7780 | lot qua tang 1: 1,964 cua so (4.2 % du lieu goc), 1,442 duong
+[1/23] SA01 | dscnn_nho xong | 243s
+    [SA02/dscnn_nho] calib = 0.5686 | lot qua tang 1: 2,153 cua so (4.6 % du lieu goc), 1,448 duong
+[2/23] SA02 | dscnn_nho xong | 500s
+    [SA03/dscnn_nho] calib = 0.1222 | lot qua tang 1: 2,729 cua so (5.9 % du lieu goc), 1,450 duong
+[3/23] SA03 | dscnn_nho xong | 757s
+    [SA04/dscnn_nho] calib = 0.0948 | lot qua tang 1: 3,037 cua so (6.5 % du lieu goc), 1,445 duong
+[4/23] SA04 | dscnn_nho xong | 1002s
+    [SA05/dscnn_nho] calib = 0.1041 | lot qua tang 1: 2,652 cua so (5.7 % du lieu goc), 1,450 duong
+[5/23] SA05 | dscnn_nho xong | 1252s
+    [SA06/dscnn_nho] calib = 0.0911 | lot qua tang 1: 2,739 cua so (5.9 % du lieu goc), 1,448 duong
+[6/23] SA06 | dscnn_nho xong | 1611s
+    [SA07/dscnn_nho] calib = 0.1144 | lot qua tang 1: 2,706 cua so (5.8 % du lieu goc), 1,450 duong
+[7/23] SA07 | dscnn_nho xong | 1904s
+    [SA08/dscnn_nho] calib = 0.1184 | lot qua tang 1: 2,960 cua so (6.3 % du lieu goc), 1,449 duong
+[8/23] SA08 | dscnn_nho xong | 2081s
+    [SA09/dscnn_nho] calib = 0.0902 | lot qua tang 1: 3,068 cua so (6.6 % du lieu goc), 1,448 duong
+[9/23] SA09 | dscnn_nho xong | 2300s
+    [SA10/dscnn_nho] calib = 0.0856 | lot qua tang 1: 3,127 cua so (6.7 % du lieu goc), 1,450 duong
+[10/23] SA10 | dscnn_nho xong | 2524s
+    [SA11/dscnn_nho] calib = 0.1116 | lot qua tang 1: 2,885 cua so (6.2 % du lieu goc), 1,448 duong
+[11/23] SA11 | dscnn_nho xong | 2792s
+    [SA12/dscnn_nho] calib = 0.0778 | lot qua tang 1: 2,818 cua so (6.0 % du lieu goc), 1,450 duong
+[12/23] SA12 | dscnn_nho xong | 3008s
+    [SA13/dscnn_nho] calib = 0.0805 | lot qua tang 1: 3,041 cua so (6.5 % du lieu goc), 1,448 duong
+[13/23] SA13 | dscnn_nho xong | 3227s
+    [SA14/dscnn_nho] calib = 0.0637 | lot qua tang 1: 3,267 cua so (7.0 % du lieu goc), 1,448 duong
+[14/23] SA14 | dscnn_nho xong | 3450s
+    [SA15/dscnn_nho] calib = 0.0970 | lot qua tang 1: 2,998 cua so (6.4 % du lieu goc), 1,449 duong
+[15/23] SA15 | dscnn_nho xong | 3713s
+    [SA16/dscnn_nho] calib = 0.0895 | lot qua tang 1: 3,046 cua so (6.5 % du lieu goc), 1,449 duong
+[16/23] SA16 | dscnn_nho xong | 3977s
+    [SA17/dscnn_nho] calib = 0.0531 | lot qua tang 1: 3,215 cua so (6.9 % du lieu goc), 1,452 duong
+[17/23] SA17 | dscnn_nho xong | 4189s
+    [SA18/dscnn_nho] calib = 0.1278 | lot qua tang 1: 2,679 cua so (5.7 % du lieu goc), 1,453 duong
+[18/23] SA18 | dscnn_nho xong | 4435s
+    [SA19/dscnn_nho] calib = 0.1674 | lot qua tang 1: 2,721 cua so (5.8 % du lieu goc), 1,454 duong
+[19/23] SA19 | dscnn_nho xong | 4685s
+    [SA20/dscnn_nho] calib = 0.1883 | lot qua tang 1: 2,573 cua so (5.5 % du lieu goc), 1,455 duong
+[20/23] SA20 | dscnn_nho xong | 5021s
+    [SA21/dscnn_nho] calib = 0.1085 | lot qua tang 1: 2,646 cua so (5.7 % du lieu goc), 1,454 duong
+[21/23] SA21 | dscnn_nho xong | 5276s
+    [SA22/dscnn_nho] calib = 0.0686 | lot qua tang 1: 3,285 cua so (7.0 % du lieu goc), 1,452 duong
+[22/23] SA22 | dscnn_nho xong | 5535s
+    [SA23/dscnn_nho] calib = 0.1239 | lot qua tang 1: 2,920 cua so (6.2 % du lieu goc), 1,452 duong
+[23/23] SA23 | dscnn_nho xong | 5786s
+
+======================================================================================
+MUC DO LOC CUA TANG 1 TAI DIEM HIEU CHUAN (trung binh qua cac vong)
+======================================================================================
+  dscnn_nho   :     2,836 cua so (  6.1 %),  1,450 duong   | toan bo: 46,683 cua so, 1,451 duong
+
+  Che do --tier2_full: tang 2 huan luyen tren TOAN BO du lieu.
+  Cot ben trai chi de tham khao ve muc do loc cua tang 1.
+
+======================================================================================
+KIEN TRUC PHAN TANG — 23 vong LOSO | tang 2 huan luyen tren TOAN BO du lieu
+======================================================================================
+
+--- Tang 1 = dscnn_nho ---
+  Chi phi: tang 1 = 12,016 MAC | tang 2 = 1,074,080 MAC
+  Arena  : tang 1 = 12.4 KB | tang 2 = 85.7 KB
+
+  Diem lam viec giu do nhay toi da voi chi phi thap nhat:
+    op = 0.437
+    ti le kich hoat tang 2   :   4.9 %
+    do nhay tang 1           : 0.9853  <- can tren (H2)
+    do nhay he thong         : 0.9694
+    precision he thong       : 0.8703
+    do nhay muc su kien      : 0.9919
+    chi phi trung binh       : 64,449 MAC/cua so
+    giam so voi chay lien tuc: 16.67 lan  <- H1
+
+  H2: so diem lam viec co do nhay he thong VUOT do nhay tang 1 = 0 / 60
+    -> Dung nhu H2: do nhay tang 1 la can tren tuyet doi
+
+Da luu results/cascade_f23_s42_tier2full.csv, _summary.csv, _datainfo.csv va figures/h7_phantang_tier2full.png (5787s)
+
+# Ket thuc: XONG, 96.8 phut

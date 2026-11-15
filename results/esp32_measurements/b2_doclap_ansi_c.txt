@@ -1,0 +1,35 @@
+Do ngay 15/11/2026. fall_bench, C THUAN (CONFIG_NN_ANSI_C=y), -Og, 160 MHz.
+Firmware co vTaskDelay(1) giua cac lan chay, NGOAI vung tinh gio.
+So sanh: b2_doclap.txt (ESP-NN) = 3.020 us, arena 7,00 KB.
+=====================================================
+ MO HINH: b2_doclap
+=====================================================
+  Kich thuoc tep      : 15984 byte (15.61 KB)
+  Arena cap phat      : 122880 byte (120.00 KB)
+  Arena SU DUNG THAT  : 6780 byte (6.62 KB)   <<< so lieu bao cao
+  Muc su dung arena   : 5.5 %
+  Dau vao : kieu 9, so chieu 3, tong 300 phan tu
+            scale = 0.18535462, zero_point = -3
+  Dau ra  : kieu 9, 1 byte
+            scale = 0.00390625, zero_point = -128
+  Heap truoc: 266532 byte | sau khi cap phat: 266140 byte
+=====================================================
+ KIEM CHUNG BANG GOLDEN VECTORS
+=====================================================
+  #0 0.992188 0.996094 0.003906 DAT
+  #1 0.011719 0.007812 0.003906 DAT
+  #2 0.996094 0.996094 0.000000 DAT
+  #3 0.996094 0.996094 0.000000 DAT
+  #4 0.000000 0.000000 0.000000 DAT
+  #5 0.000000 0.000000 0.000000 DAT
+  #6 0.000000 0.000000 0.000000 DAT
+  #7 0.000000 0.000000 0.000000 DAT
+  Nguong 0.005859 | 8/8 vector dat
+=====================================================
+ DO DO TRE SUY LUAN
+=====================================================
+  So lan do  : 200 (bo qua 10 lan dau)
+  Trung binh : 12354.0 us   <<< so lieu bao cao
+  Nhanh nhat : 12353 us | Cham nhat: 12356 us | Do tan mat: 0.0 %
+  Thu vien   : C thuan (ANSI C)
+=====================================================

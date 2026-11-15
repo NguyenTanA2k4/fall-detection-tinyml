@@ -1,0 +1,48 @@
+{
+  "ten": "tang1_dscnn_nho",
+  "vai_tro": "Tang loc cua kien truc phan tang. Chay tren MOI cua so.",
+  "so_tham_so": 801,
+  "kich_thuoc_tep_byte": 12784,
+  "kich_thuoc_tep_kb": 12.48,
+  "arena_uoc_luong_kb": 12.44,
+  "cua_so": {
+    "so_mau": 100,
+    "so_kenh": 3,
+    "tan_so_hz": 50,
+    "do_dai_giay": 2.0,
+    "buoc_nhay_giay": 1.0
+  },
+  "chuan_hoa": {
+    "mean": [
+      -0.009009198285639286,
+      -0.6620462536811829,
+      -0.1027926430106163
+    ],
+    "std": [
+      0.4394087493419647,
+      0.6059525012969971,
+      0.49255862832069397
+    ],
+    "ghi_chu": "x_chuan = (x_g - mean) / std, tinh theo tung truc"
+  },
+  "luong_tu_hoa": {
+    "input_dtype": "int8",
+    "input_shape": [
+      1,
+      100,
+      3
+    ],
+    "input_scale": 0.18535462021827698,
+    "input_zero_point": -3,
+    "output_dtype": "int8",
+    "output_scale": 0.00390625,
+    "output_zero_point": -128
+  },
+  "nguong_goi_y": 0.357,
+  "kiem_tra_tren_tap_kiem_dinh": {
+    "sensitivity": 0.9871,
+    "specificity": 0.9835,
+    "precision": 0.6599
+  },
+  "canh_bao": "Tep nay huan luyen tren TOAN BO nhom SA nen chi so o tren KHONG phai ket qua danh gia. Ket qua danh gia lay tu giao thuc LOSO trong chuong 4."
+}
