@@ -1,0 +1,14 @@
+flowchart TB
+  subgraph PC["Phía máy tính (Python, TensorFlow)"]
+    direction LR
+    A["Bộ dữ liệu SisFall<br/>38 đối tượng, 200 Hz"] --> B["Tiền xử lý<br/>hạ 50 Hz, cửa sổ 2 s"] --> C["Chia theo đối tượng<br/>LOSO 23 vòng nhóm SA"] --> D["Huấn luyện<br/>B0, B1, B2, tầng lọc"]
+    D --> E["Nén mô hình<br/>INT8, tỉa"] --> F["Phân tầng<br/>chọn điểm làm việc"]
+  end
+  subgraph DEV["Phía thiết bị (ESP-IDF, TFLite Micro)"]
+    direction LR
+    G["Chuyển đổi sang<br/>mảng C trong firmware"] --> H["fall_bench: đo độ trễ,<br/>vùng nhớ, golden vectors"]
+    G --> I["power_bench: đo<br/>năng lượng bằng INA219"]
+    G --> J["fall_demo: suy luận<br/>thời gian thực với MPU6050"]
+  end
+  C --> K["Đánh giá độc lập<br/>nhóm cao tuổi SE"]
+  F --> G

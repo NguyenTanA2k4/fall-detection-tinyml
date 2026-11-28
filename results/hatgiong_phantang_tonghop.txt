@@ -1,0 +1,30 @@
+====================================================================================================
+PHAN TANG VOI NHIEU HAT GIONG — so voi B1 INT8 chay lien tuc CUNG lan huan luyen
+====================================================================================================
+
+Diem lam viec chinh (muc tieu do nhay tang loc tren kiem dinh = 0.98)
+      so_vong  kich_hoat_%  do_tre_uoc_us  PT_do_nhay  B1_do_nhay  PT_bo_sot  B1_bo_sot  bo_sot_them  PT_canh_bao_sai  B1_canh_bao_sai  PT_fa_gio  B1_fa_gio
+seed                                                                                                                                                        
+1          23       4.7484      2206.3737      0.9768      0.9820         40         31            9               21               27     1.2547     1.6131
+2          23       4.6269      2195.9987      0.9791      0.9867         36         23           13               26               29     1.5534     1.7326
+3          23       5.0042      2228.2043      0.9797      0.9878         35         21           14               18               20     1.0754     1.1949
+42         23       4.8070      2211.3722      0.9872      0.9913         22         15            7               25               29     1.4936     1.7325
+
+  Tren 4 hat giong du 23 vong:
+    bo sot them so voi B1: [9, 13, 14, 7] (TB 10.75) -> phan tang bo sot nhieu hon o 4/4 hat giong, bang o 0, it hon o 0
+    giam do nhay: TB 0.62 diem (min 0.41, max 0.81)
+    canh bao sai: phan tang [21, 26, 18, 25] so voi B1 [27, 29, 20, 29]
+    kich hoat TB 4.80 % -> do tre uoc luong TB 2210 us (giam 3.86 lan so voi B1 lien tuc 8537 us)
+
+Tat ca muc tieu (trung binh qua cac hat giong du 23 vong):
+                kich_hoat                 do_nhay                  bo_sot            fa_gio                
+                     mean     min     max    mean     min     max    mean  min  max    mean     min     max
+target_sens_val                                                                                            
+0.9000             0.0365  0.0345  0.0392  0.9240  0.9142  0.9339  131.00  114  148  0.8364  0.7766  0.8961
+0.9500             0.0415  0.0395  0.0436  0.9661  0.9600  0.9751   58.50   43   69  1.0754  0.9559  1.1351
+0.9800             0.0480  0.0463  0.0500  0.9807  0.9768  0.9872   33.25   22   40  1.3442  1.0754  1.5534
+0.9900             0.0605  0.0594  0.0632  0.9854  0.9814  0.9884   25.25   20   32  1.4339  1.0754  1.6728
+0.9990             0.3234  0.1894  0.4445  0.9870  0.9820  0.9913   22.50   15   31  1.5235  1.1351  1.7326
+0.9999             0.3422  0.2093  0.4678  0.9870  0.9820  0.9913   22.50   15   31  1.5235  1.1351  1.7326
+
+  Doi chieu B1 o 10 Hz (dau phay dong, 4 hat giong): bo sot [8, 13, 13, 17], canh bao sai [18, 20, 15, 15], do tre 3.177 us

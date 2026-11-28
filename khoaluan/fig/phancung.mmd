@@ -1,0 +1,7 @@
+flowchart LR
+  BAT["Pin LiPo 3,7 V<br/>2.000 mAh"] --> PM["Mô-đun sạc và tăng áp<br/>IP5306 (MHCD42)"]
+  PM -- "5 V" --> INA["INA219<br/>(chỉ khi đo năng lượng)"]
+  INA -- "5 V" --> ESP["ESP32-S3<br/>ổn áp 3,3 V trên bo"]
+  ESP -- "3,3 V, I2C<br/>GPIO8 / GPIO9" --> MPU["MPU6050<br/>±16 g"]
+  ESP --> LED["Đèn RGB trên bo<br/>GPIO48"]
+  ESP -. "USB: nạp chương trình,<br/>đọc nhật ký" .-> PC["Máy tính"]

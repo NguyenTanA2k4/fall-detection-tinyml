@@ -26,3 +26,14 @@ deploy/*_model.cc
 deploy/*_model.h
 deploy/golden_vectors.h
 models_out/
+
+# Ban nhap khoa luan va de cuong (tep Word lon, tao lai duoc bang khoaluan/build.py)
+/Khoa_luan_*.docx
+/De_cuong_*.docx
+
+# Ma mo hinh sinh tu dong (moi thu muc con)
+deploy/**/*_model.cc
+deploy/**/*_model.h
+
+# Thong tin mat: WiFi, token Telegram
+**/wifi_cau_hinh.h

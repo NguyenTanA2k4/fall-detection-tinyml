@@ -198,3 +198,93 @@ ADL_canh_bao_sai                  378.0000      6.0000     77.0000      6.0000  
 ADL_gio                             5.0028      5.0028      5.0028      5.0028                  5.0028
 ADL_canh_bao_sai_moi_gio           75.5580      1.1993     15.3914      1.1993                 30.9828
 tap_am_SE_cua_so_bao_sai         1989.0000     20.0000    214.0000     20.0000                427.0000
+
+==============================================================================
+PHAN TANG LAN 2 (co moc B1 lien tuc cung lan huan luyen) — cascade_v2_*_lan2*
+==============================================================================
+
+--- Tang loc: dscnn_nho ---
+                 activation_rate  tier1_sens_test  win_sens  win_prec  event_recall  event_precision  fa_per_hour     cost_avg  cost_lientuc
+target_sens_val                                                                                                                             
+0.9000                    0.0367           0.9127    0.9013    0.8951        0.9287           0.9908       0.8961   68257.3531     1074080.0
+0.9500                    0.0416           0.9627    0.9513    0.8815        0.9751           0.9892       1.1351   73447.8467     1074080.0
+0.9800                    0.0481           0.9858    0.9688    0.8711        0.9872           0.9859       1.4936   80446.8473     1074080.0
+0.9900                    0.0632           0.9904    0.9705    0.8671        0.9884           0.9842       1.6728   96647.1735     1074080.0
+0.9990                    0.4118           0.9971    0.9734    0.8656        0.9913           0.9837       1.7325  471094.0863     1074080.0
+0.9999                    0.4192           0.9983    0.9734    0.8656        0.9913           0.9837       1.7325  479047.7095     1074080.0
+  B1 lien tuc cung lan: win_sens 0.9734 | win_prec 0.8656 | event_recall 0.9913 | event_precision 0.9837 | fa_per_hour 1.7325 | bo sot 15 / 1723 | canh bao sai 29
+  muc 0.9: bo sot 123 | canh bao sai 15
+  muc 0.95: bo sot 43 | canh bao sai 19
+  muc 0.98: bo sot 22 | canh bao sai 25
+  muc 0.99: bo sot 20 | canh bao sai 28
+  muc 0.999: bo sot 15 | canh bao sai 29
+  muc 0.9999: bo sot 15 | canh bao sai 29
+
+--- nguong lan 2: chua co ([Errno 2] No such file or directory: 'results/cascade_v2_nguong_f23_s42_lan2.csv')
+
+==============================================================================
+TAN SO LAY MAU (RQ1) — results/tanso_tonghop.csv (run_tanso.py)
+==============================================================================
+                             0         1         2                                         3          4        5        6        7                                         8         9
+model                       B1        B1        B1                                        B1         B1       B2       B2       B2                                        B2        B2
+fs                          10        20        25                                        50        100       10       20       25                                        50       100
+win                         20        40        50                                       100        200       20       40       50                                       100       200
+margin                     5.0      10.0      12.0                                       NaN       50.0      5.0     10.0     12.0                                       NaN      50.0
+n_windows              74791.0   74785.0   74785.0                                       NaN    74760.0  74791.0  74785.0  74785.0                                       NaN   74760.0
+pos_rate                0.0265    0.0254     0.024                                       NaN     0.0242   0.0265   0.0254    0.024                                       NaN    0.0242
+params                   33953     33953     33953                                     33953      33953     2369     2369     2369                                      2369      2369
+macs                  216480.0  430880.0  527840.0                                       NaN  2146080.0  16672.0  33312.0  41040.0                                       NaN  166432.0
+n_folds                     23        23        23                                        23         23       23       23       23                                        23        23
+sensitivity_mean        0.9727    0.9744    0.9722                                    0.9676     0.9695   0.9772   0.9755   0.9773                                    0.9814    0.9769
+specificity_mean        0.9983    0.9983    0.9977                                    0.9952     0.9926    0.995   0.9954   0.9959                                    0.9872    0.9791
+precision_mean          0.9537    0.9518    0.9331                                      0.87     0.8101   0.8729   0.8793   0.8846                                    0.7161    0.6058
+f1_mean                 0.9626    0.9625    0.9514                                     0.915     0.8812   0.9214   0.9237   0.9281                                    0.8266    0.7451
+mcc_mean                0.9616    0.9615    0.9505                                    0.9141     0.8816   0.9204    0.923   0.9272                                    0.8318    0.7592
+event_recall_mean       0.9901    0.9901    0.9843                                    0.9861      0.993   0.9919   0.9872   0.9878                                    0.9925    0.9884
+event_precision_mean    0.9916    0.9861    0.9857                                    0.9842     0.9882   0.9756   0.9739   0.9755                                    0.9656    0.9601
+event_f1_mean           0.9907    0.9879    0.9847                                    0.9849     0.9905   0.9835   0.9803   0.9814                                    0.9786    0.9729
+fa_per_hour_mean         0.898    1.4936    1.5533                                    1.6728     1.2547   2.6305   2.8115   2.6305                                    3.7699    4.6611
+sensitivity_std         0.0262    0.0297    0.0321                                    0.0303     0.0293   0.0191   0.0286   0.0243                                    0.0236    0.0333
+precision_std           0.0337    0.0325    0.0511                                    0.0498     0.0639   0.0467   0.0542   0.0464                                    0.0568    0.0643
+event_recall_std        0.0181    0.0172    0.0253                                    0.0218     0.0126   0.0112   0.0195   0.0184                                    0.0126    0.0258
+total_events              1723      1723      1723                                      1723       1723     1723     1723     1723                                      1723      1723
+total_missed                17        17        27                                        24         12       14       22       21                                        13        20
+total_false_alarms          15        25        26                                        28         21       44       47       44                                        63        78
+total_recorded_hours   16.6747   16.6736   16.6736                                   16.6722    16.6692  16.6747  16.6736  16.6736                                   16.6722   16.6692
+nguon                      NaN       NaN       NaN  b1_bs256_s42_fixthr0.5_evv2_summary.json        NaN      NaN      NaN      NaN  b2_bs256_s42_fixthr0.5_evv2_summary.json       NaN
+event_sens_old_mean        NaN       NaN       NaN                                    0.9896        NaN      NaN      NaN      NaN                                    0.9954       NaN
+thr_mean                   NaN       NaN       NaN                                       0.5        NaN      NaN      NaN      NaN                                       0.5       NaN
+specificity_std            NaN       NaN       NaN                                    0.0021        NaN      NaN      NaN      NaN                                     0.004       NaN
+f1_std                     NaN       NaN       NaN                                    0.0285        NaN      NaN      NaN      NaN                                      0.04       NaN
+event_precision_std        NaN       NaN       NaN                                    0.0203        NaN      NaN      NaN      NaN                                    0.0352       NaN
+
+==============================================================================
+TAN SO LAY MAU TREN THIET BI — results/esp32_measurements/tanso_bench.txt
+(fall_bench, CHE_DO_TANSO, 160 MHz, ESP-NN; trung binh 3 luot x 200 lan)
+==============================================================================
+            ten  fs     mac   tep  arena golden    tb_us  lech_luot_pct  min_us  max_us  arena_kb
+        b1_10hz  10  216480 47240  25692    4/4  3176.83           0.01    3128    3227     25.09
+        b1_20hz  20  430880 47240  26652    4/4  4586.00           0.17    4524    4642     26.03
+        b1_25hz  25  527840 47240  27036    4/4  5197.43           0.14    5139    5255     26.40
+       tang2_b1  50 1074080 47240  29532    8/8  8580.40           0.09    8519    8638     28.84
+       b1_100hz 100 2146080 47240  34332    4/4 15264.10           0.00   15240   15289     33.53
+        b2_10hz  10   16672 15984   4732    4/4  1187.80           0.00    1176    1202      4.62
+        b2_20hz  20   33312 15984   5244    4/4  1654.20           0.00    1643    1666      5.12
+        b2_25hz  25   41040 15984   5532    4/4  1884.80           0.00    1877    1893      5.40
+      b2_doclap  50   83232 15984   7164    8/8  3027.20           0.00    3019    3038      7.00
+       b2_100hz 100  166432 15984  10364    4/4  5494.90           0.00    5481    5511     10.12
+tang1_dscnn_nho  50   28816 12784   4892    7/8  1802.60           0.00    1791    1817      4.78
+
+  B1: do tre = 1871.9 us + 6.244 ns x MAC | R2 = 0.99996 | sai lech lon nhat 1.47 %
+    b1_10hz      10 Hz | MAC giam  4.96 lan so voi 50 Hz | do tre giam  2.70 lan | phan co dinh  58.9 %
+    b1_20hz      20 Hz | MAC giam  2.49 lan so voi 50 Hz | do tre giam  1.87 lan | phan co dinh  40.8 %
+    b1_25hz      25 Hz | MAC giam  2.03 lan so voi 50 Hz | do tre giam  1.65 lan | phan co dinh  36.0 %
+    tang2_b1     50 Hz | MAC giam  1.00 lan so voi 50 Hz | do tre giam  1.00 lan | phan co dinh  21.8 %
+    b1_100hz    100 Hz | MAC giam  0.50 lan so voi 50 Hz | do tre giam  0.56 lan | phan co dinh  12.3 %
+
+  B2: do tre = 693.0 us + 28.718 ns x MAC | R2 = 0.99966 | sai lech lon nhat 1.85 %
+    b2_10hz      10 Hz | MAC giam  4.99 lan so voi 50 Hz | do tre giam  2.55 lan | phan co dinh  58.3 %
+    b2_20hz      20 Hz | MAC giam  2.50 lan so voi 50 Hz | do tre giam  1.83 lan | phan co dinh  41.9 %
+    b2_25hz      25 Hz | MAC giam  2.03 lan so voi 50 Hz | do tre giam  1.61 lan | phan co dinh  36.8 %
+    b2_doclap    50 Hz | MAC giam  1.00 lan so voi 50 Hz | do tre giam  1.00 lan | phan co dinh  22.9 %
+    b2_100hz    100 Hz | MAC giam  0.50 lan so voi 50 Hz | do tre giam  0.55 lan | phan co dinh  12.6 %

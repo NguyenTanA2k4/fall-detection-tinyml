@@ -1,0 +1,39 @@
+{
+  "ten": "b1_25hz",
+  "mo_hinh": "B1",
+  "tan_so_hz": 25,
+  "cua_so_mau": 50,
+  "so_tham_so": 33953,
+  "so_phep_nhan_cong": 527840,
+  "kich_thuoc_tep_byte": 47240,
+  "arena_uoc_luong_kb": 59.32,
+  "chuan_hoa": {
+    "mean": [
+      -0.008984379470348358,
+      -0.6600870490074158,
+      -0.10282222926616669
+    ],
+    "std": [
+      0.4327099025249481,
+      0.5991519093513489,
+      0.4816323220729828
+    ]
+  },
+  "luong_tu_hoa": {
+    "input_shape": [
+      1,
+      50,
+      3
+    ],
+    "input_scale": 0.14616961777210236,
+    "input_zero_point": 16,
+    "output_scale": 0.00390625,
+    "output_zero_point": -128
+  },
+  "kiem_tra_nhanh_tap_kiem_dinh": {
+    "sensitivity": 0.9911,
+    "specificity": 0.9979,
+    "precision": 0.937
+  },
+  "canh_bao": "Ban trien khai de do tai nguyen; chat luong lay tu LOSO (run_tanso.py)."
+}

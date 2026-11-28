@@ -1,0 +1,12 @@
+flowchart TD
+  S["MPU6050: lấy mẫu 200 Hz"] --> P["Lọc FIR và hạ xuống 50 Hz<br/>cửa sổ 100 mẫu, bước nhảy 1 s"]
+  P --> N["Chuẩn hóa và lượng tử hóa INT8"]
+  N --> T1["Tầng 1: DS-CNN nhỏ (801 tham số)<br/>chạy trên MỌI cửa sổ, ≈1,8 ms"]
+  T1 --> Q1{"p1 ≥ ngưỡng tầng lọc<br/>(0,357)?"}
+  Q1 -- "Không (≈95 % cửa sổ)" --> K["Kết luận: không ngã<br/>chờ cửa sổ kế tiếp"]
+  Q1 -- "Có (≈5 % cửa sổ)" --> T2["Tầng 2: B1 (33.953 tham số)<br/>≈8,5 ms"]
+  T2 --> Q2{"p2 ≥ 0,5?"}
+  Q2 -- "Không" --> K
+  Q2 -- "Có" --> Q3{"Đã qua 5 s kể từ<br/>cảnh báo trước?"}
+  Q3 -- "Không" --> K
+  Q3 -- "Có" --> A["PHÁT CẢNH BÁO NGÃ"]

@@ -26,7 +26,7 @@
 | Kiểm chứng cảm biến MPU6050 và cảm biến dòng INA219 | Xong | 4.9.9 |
 | Đo năng lượng bằng INA219 | Firmware đã viết, **chưa đo** | 4.9.10 |
 | Bản C thuần cho B1 và B2 (RQ4, mọi cấu hình chính) | Xong (15/11) | 4.9.6 |
-| Suy luận thời gian thực với cảm biến thật trên thiết bị | **Chưa thực hiện** | 4.9.10 |
+| Suy luận thời gian thực với cảm biến thật trên thiết bị | **Một phần** (16/11): vòng xử lý chạy liên tục đã kiểm chứng; chưa thử theo kịch bản có đối chiếu | 4.9.9 |
 | Vòng lặp riêng SE06; cảnh báo sai của B1, B2, phân tầng trên nhóm cao tuổi | Xong (15/11) | 4.11 |
 | RQ1 — quét tần số lấy mẫu 25/50/100/200 Hz | **Chưa thực hiện** | — |
 | Lặp nhiều hạt giống ngẫu nhiên | **Chưa thực hiện**, mọi kết quả dùng hạt giống 42 | — |
@@ -1056,6 +1056,33 @@ Kết luận: phép quy đổi đơn vị đúng, nhiễu tĩnh nhỏ (0,0042 g,
 
 > **Còn một điểm chưa kiểm chứng: dấu của trục.** Trong dữ liệu SisFall, trung bình trục y trên toàn tập huấn luyện là **−0,662 g** (tham số chuẩn hóa xuất từ `export_models.py`), tức khi người đứng thẳng, trục y của cảm biến gốc chỉ xuống và đọc giá trị **âm**. MPU6050 trong phép đo trên đọc **+0,98 g**. Nếu đeo cảm biến theo đúng chiều đã đo, đầu vào của mô hình sẽ bị đảo dấu ở trục quan trọng nhất. Trước khi chạy mô hình với cảm biến thật phải: (1) lật cảm biến hoặc đổi dấu trục y trong firmware, (2) xác định chiều của trục x và z (trước–sau, trái–phải) theo hình vẽ vị trí đeo trong bài báo gốc của SisFall, (3) kiểm tra lại bằng cách đeo ở thắt lưng, đứng yên và xác nhận trục y đọc khoảng −1 g sau biến đổi. Kết luận "không cần hoán vị trục" ở trên chỉ đúng về **thứ tự** trục, chưa đúng về **dấu**.
 
+**Giải quyết dấu trục (16/11).** Hệ trục của SisFall được suy ra trực tiếp từ dữ liệu, bằng tư thế ở giây cuối các lần thử (trung bình theo mã hoạt động):
+
+| Tư thế | x | y | z |
+|---|---|---|---|
+| Đứng hoặc đi (D01, D07, đầu mọi lần thử) | ≈ 0 | **−0,97** | −0,1 |
+| Nằm sấp sau ngã về trước (F01, F04) | ≈ 0 | ≈ 0 | **−0,75 đến −0,78** |
+| Nằm ngửa sau ngã ra sau (F02, F11, F14) | ≈ 0 | ≈ 0 | **+0,80 đến +0,86** |
+| Nằm nghiêng sau ngã sang bên (F03, F12) | ±, độ lệch chuẩn 0,84–0,88 | ≈ 0 | — |
+
+Gia tốc kế đọc +1 g trên trục hướng lên, nên trong SisFall: **y chỉ xuống chân, z chỉ ra phía trước bụng**. Vì ADXL345 là hệ trục thuận, **x chỉ sang phải** người đeo. Với cách đeo MPU6050 áp vào bụng, mặt linh kiện quay ra ngoài, mũi tên Y chỉ lên, phép biến đổi đúng là **đổi dấu cả x và y** (quay 180° quanh trục z). Chỉ đổi dấu riêng y như ghi chú trên sẽ là phép soi gương, không thể tạo ra bằng cách đặt cảm biến. Firmware `fall_demo` dùng phép biến đổi này; việc xác nhận khi đeo thật (đứng yên đọc y ≈ −1 g) còn chờ.
+
+**Chạy thời gian thực (firmware `fall_demo`, 16/11).** Vòng xử lý hoàn chỉnh chạy liên tục trên ESP32-S3: MPU6050 lấy mẫu 200 Hz qua bộ đệm FIFO (nhịp do cảm biến giữ) → đổi trục → lọc FIR 81 hệ số và hạ xuống 50 Hz, kiểm chứng trên máy tính là trùng khít `scipy.signal.decimate` dùng khi dựng dữ liệu → chuẩn hóa, lượng tử hóa → tầng lọc → B1 khi được kích hoạt → cảnh báo với thời gian trơ 5 giây. Lấy mẫu và suy luận chạy ở hai lõi khác nhau. Một phiên 11 phút (761 cửa sổ; nhật ký `results/logs/demo_phien1_16-11.txt`):
+
+| Đại lượng | Giá trị |
+|---|---|
+| Golden vector của hai mô hình trong firmware | Đạt |
+| Tần số lấy mẫu đo được | **200,04 Hz** (đồng hồ cảm biến nhanh 0,02 %) |
+| Tràn FIFO / lỗi I2C / cửa sổ bị mất | **0 / 0 / 0** |
+| Thời gian đọc FIFO lớn nhất mỗi chu kỳ 20 ms | 1,63 ms |
+| Xử lý một cửa sổ, chỉ tầng lọc | **2,89–2,92 ms** thường gặp (2,79–3,59 ms trên cả phiên) |
+| Xử lý một cửa sổ, có kích hoạt B1 | **12,55–13,18 ms** |
+| Đầu ra tầng lọc khi cảm biến nằm yên | 0,000 |
+
+Thời gian xử lý tính từ lúc cửa sổ đủ mẫu đến lúc có quyết định, nên lớn hơn độ trễ suy luận ở mục 4.9.3 khoảng 1,1 ms (1.801 so với khoảng 2.900 µs); phần chênh gồm chuẩn hóa, lượng tử hóa 300 giá trị và chuyển dữ liệu giữa hai lõi. Ngay cả khi phải chạy B1, toàn bộ xử lý chỉ chiếm khoảng 1,3 % chu kỳ 1 giây.
+
+*Phiên này chưa phải đánh giá chất lượng.* Cảm biến được cầm tay lắc, thả và đập xuống nệm, không theo kịch bản và không ghi lại thời điểm. Tỉ lệ kích hoạt 9,3 % (71/761 cửa sổ) và 15 lần cảnh báo chỉ phản ánh mức vận động mạnh của phiên thử. Quan sát định tính: các cú đập có đỉnh 8–13 g nhưng B1 trả về gần 0 xuất hiện nhiều lần, tức B1 không cảnh báo chỉ vì gia tốc lớn.
+
 **Cảm biến dòng INA219** (firmware `i2c_scan`). Phản hồi tại địa chỉ 0x40; thanh ghi cấu hình đọc về 0x399F đúng giá trị mặc định; thanh ghi hiệu chuẩn đặt 4096 cho điện trở đo 0,1 Ω, tương ứng độ phân giải 0,1 mA. Nhiễu nền khi không có tải khoảng ±0,3 mA.
 
 **Cảm biến ADXL345** — cùng loại với cảm biến của bộ dữ liệu — **chưa được kiểm chứng**.
@@ -1063,7 +1090,7 @@ Kết luận: phép quy đổi đơn vị đúng, nhiễu tĩnh nhỏ (0,0042 g,
 ### 4.9.10. Giới hạn của phần đo đạc
 
 - **Chưa đo năng lượng.** Firmware `power_bench` đã viết xong: bo mạch chạy bằng pin qua mạch tăng áp IP5306, tự đo bảy chế độ × ba lần lặp, lưu vào bộ nhớ Flash và in ra khi cắm lại USB. INA219 đặt giữa ngõ ra 5 V của IP5306 và chân 5V của bo mạch, nên đo **công suất toàn bo ở 5 V**: gồm ổn áp tuyến tính 5 V → 3,3 V trên bo (linh kiện chân SOT-223 thấy trên ảnh bo mạch), các đèn báo và chip chuyển USB–UART, nhưng **không gồm** tổn hao của IP5306 — phần này được tính riêng bằng hiệu suất giả định 0,85 khi ước lượng thời lượng pin. Vì ổn áp tuyến tính, dòng ở 5 V xấp xỉ dòng của phần 3,3 V cộng dòng tĩnh của ổn áp, nên khi so với công trình đo ở chân 3,3 V cần so **dòng (mA)** chứ không so công suất. Cảm biến được tháo ra khi đo, nên chế độ nền không gồm dòng của cảm biến. Dự báo trước khi đo xem mục 4.9.8.
-- **Chưa chạy suy luận với cảm biến thật.** MPU6050 đã được kiểm chứng về đơn vị và trục (mục 4.9.9), nhưng các số liệu độ trễ ở đây vẫn đo trên dữ liệu nhúng sẵn trong phần mềm. Chưa có vòng xử lý hoàn chỉnh "đọc cảm biến → hạ tần số → chuẩn hóa → suy luận → cảnh báo" chạy liên tục trên thiết bị, nên chưa đo được chi phí giao tiếp I2C, độ ổn định chu kỳ lấy mẫu (yêu cầu của RQ1), và chưa có bằng chứng mô hình hoạt động đúng trên tín hiệu của cảm biến khác loại với bộ dữ liệu.
+- **Suy luận với cảm biến thật mới kiểm chứng về mặt hệ thống.** Vòng xử lý hoàn chỉnh đã chạy liên tục 11 phút không mất mẫu, đo được chi phí I2C và độ ổn định lấy mẫu (mục 4.9.9). Chưa có phép thử theo kịch bản có đối chiếu thời điểm (ngã mô phỏng và hoạt động thường ngày), nên chưa có bằng chứng định lượng rằng mô hình phân loại đúng trên tín hiệu của MPU6050 — loại cảm biến khác với bộ dữ liệu.
 - **Mô hình tỉa có cấu trúc mới có chỉ số mức cửa sổ và độ nhạy sự kiện theo định nghĩa lỏng** (mục 4.7.3). Chưa chạy đánh giá sự kiện theo định nghĩa chặt, nên chưa đặt được lên đường biên đánh đổi cùng ba phương án ở mục 4.10, dù đã có độ trễ đo thật.
 - **So sánh thư viện nhân tính toán chưa gồm hai mô hình tỉa** (mục 4.9.6); ba mô hình triển khai đã đủ hai thư viện.
 - **Chưa khảo sát ảnh hưởng của tần số CPU và mức tối ưu biên dịch.** Mọi số đo dùng 160 MHz và mức `-Og` mặc định. Các nhân ESP-NN viết bằng hợp ngữ nên ít bị ảnh hưởng, nhưng phần còn lại của thư viện suy luận có thể nhanh hơn ở mức tối ưu hiệu năng (`-O2`). Phép đo năng lượng giữ nguyên cấu hình này để so sánh được với số đo độ trễ. ESP32-S3 chạy được tới 240 MHz, và hạ xuống 80 MHz để tiết kiệm năng lượng cũng là một phương án chưa được thử.
@@ -1190,7 +1217,7 @@ Kết quả này trả lời một phần câu hỏi ở mục 4.3.6 về sự p
 1. **Đo năng lượng** bằng `power_bench` (mục 4.9.10).
 2. ~~Nạp hai mô hình tỉa 0,7 lên `fall_bench`~~ — xong ngày 15/11 (mục 4.7.1, 4.7.3). Còn lại cho đường biên: đánh giá sự kiện chặt của mô hình tỉa có cấu trúc (mục 4.10).
 3. ~~Đo bản C thuần cho B1 và B2~~ — xong 15/11 (mục 4.9.6), kèm lần đo kiểm tra firmware mới.
-4. **Giải quyết dấu trục cảm biến**, rồi chạy suy luận thời gian thực với cảm biến (mục 4.9.9).
+4. ~~Giải quyết dấu trục cảm biến, chạy suy luận thời gian thực~~ — xong phần hệ thống 16/11 (`fall_demo`, mục 4.9.9). Còn: thử theo kịch bản có đánh dấu thời điểm, đeo thật ở thắt lưng.
 5. ~~Đánh giá B1, B2, phân tầng trên tập âm nhóm cao tuổi và chạy vòng SE06~~ — xong 15/11 (mục 4.11).
 6. **Tỉ lệ kích hoạt theo mức vận động** — đã có cho nhóm cao tuổi (mục 4.11.4); còn thiếu bảng cho nhóm SA từ dự đoán đã lưu (mục 4.3.6).
 7. Quyết định với RQ1 (quét tần số lấy mẫu) và nhiều hạt giống: làm, hoặc chính thức chuyển thành giới hạn trong đề cương. Hiện đề cương vẫn cam kết cả hai.

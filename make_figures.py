@@ -57,9 +57,11 @@ def find_one(pattern):
 b0 = load("b0_loso.csv")
 b1 = find_one("b1_bs256_s42_fixthr0.5_evv2_loso.csv")
 b2 = find_one("b2_bs256_s42_fixthr0.5_evv2_loso.csv")
-cas_d = find_one("cascade_v2_dscnn_nho_f23_s42.csv")
+# Lan chay 2 (17/11/2026): cung lan huan luyen co ca moc B1 chay lien tuc
+cas_d = find_one("cascade_v2_dscnn_nho_f23_s42_lan2.csv")
+b1_cung_luot = find_one("cascade_v2_dscnn_nho_f23_s42_lan2_b1lientuc.csv")
 cas_n = find_one("cascade_v2_nguong_f23_s42.csv")
-cur_d = find_one("cascade_v2_dscnn_nho_f23_s42_curve.csv")
+cur_d = find_one("cascade_v2_dscnn_nho_f23_s42_lan2_curve.csv")
 cur_n = find_one("cascade_v2_nguong_f23_s42_curve.csv")
 
 # ============ HINH 1: hai muc danh gia xep hang nguoc nhau ============
@@ -292,13 +294,14 @@ try:
                 label=f"{tag.upper()} — AP = {ap:.4f}")
         ok = True
     if ok:
-        ax.axhline(0.0246, color="gray", ls=":", lw=1.2,
-                   label="Mốc ngẫu nhiên (2,46 %)")
+        _pr = float(yy.mean())   # ti le duong thuc te cua tap LOSO-SA gop
+        ax.axhline(_pr, color="gray", ls=":", lw=1.2,
+                   label=f"Mốc ngẫu nhiên ({_pr*100:.2f} %)".replace(".", ","))
         ax.set_xlabel("Độ nhạy (Recall)")
         ax.set_ylabel("Độ chính xác (Precision)")
         ax.set_ylim(0, 1.02)
-        ax.set_title("Đường cong Precision–Recall, gộp 23 vòng LOSO\n"
-                     "Mức cửa sổ, tỉ lệ lớp dương 2,46 %")
+        ax.set_title("Đường cong Precision–Recall, gộp 23 vòng LOSO nhóm SA\n"
+                     f"Mức cửa sổ, tỉ lệ lớp dương {_pr*100:.2f} %".replace(".", ","))
         ax.legend(loc="lower left")
         fig.tight_layout(); fig.savefig(F / "h9_precision_recall.png", dpi=160)
         print("  h9_precision_recall.png")
@@ -353,20 +356,47 @@ if b1 is not None and b2 is not None and cas_d is not None:
         best = sel.iloc[0]
         lat_cas = LATENCY_US["tang_loc"] + LATENCY_US["B1"] * best.activation_rate
         pts = [
-            ("B1 chạy liên tục", LATENCY_US["B1"], b1.event_recall.mean(), "#4472C4"),
+            ("B1 đối chứng\n(chất lượng FP32, độ trễ INT8)", LATENCY_US["B1"], b1.event_recall.mean(), "#4472C4"),
+        ] + ([("B1 INT8 cùng lượt\nvới phân tầng", LATENCY_US["B1"],
+               b1_cung_luot.event_recall.mean(), "#2F4B7C")]
+             if b1_cung_luot is not None else []) + [
             ("B2 chạy độc lập", LATENCY_US["B2"], b2.event_recall.mean(), "#ED7D31"),
             ("Kiến trúc phân tầng", lat_cas, best.event_recall, "#70AD47"),
         ]
-        fig, ax = plt.subplots(figsize=(8.5, 5.5))
+        # Them B1, B2 o 10 Hz: chat luong LOSO dau phay dong (run_tanso.py),
+        # do tre INT8 do tren thiet bi (results/esp32_measurements/tanso_bench.txt)
+        try:
+            import io as _io
+            _ts = pd.read_csv("results/tanso_tonghop.csv")
+            _L = [l for l in open("results/esp32_measurements/tanso_bench.txt", encoding="utf-8")
+                  if l.startswith("TANSO,")]
+            _tb = pd.read_csv(_io.StringIO("".join(_L)),
+                              names="x,lap,ten,fs,win,mac,tep,arena,tb,mn,mx,golden".split(","))
+            _lat = _tb.groupby("ten").tb.mean()
+            for _m, _col in [("B1", "#4472C4"), ("B2", "#ED7D31")]:
+                _r = _ts[(_ts.model == _m) & (_ts.fs == 10)].iloc[0]
+                pts.append((f"{_m} ở 10 Hz\n(chất lượng FP32, độ trễ INT8)",
+                            _lat[f"{_m.lower()}_10hz"], _r.event_recall_mean, _col + "|rong"))
+        except Exception as _e:
+            print("  h11: bo qua diem 10 Hz:", _e)
+        fig, ax = plt.subplots(figsize=(9.5, 6))
+        OFF = {"B2 ở 10 Hz": (-20, -52), "B1 ở 10 Hz": (14, -8), "B2 chạy": (10, 12),
+               "Kiến trúc": (-30, -44), "B1 INT8": (-150, 10), "B1 đối chứng": (-170, -40)}
         for name, lat, rec, col in pts:
-            ax.scatter(lat / 1000, rec, s=220, color=col, zorder=3,
-                       edgecolors="white", linewidths=1.5)
-            ax.annotate(f"{name}\n{lat/1000:.2f} ms | {rec:.4f}",
-                        (lat / 1000, rec), fontsize=9,
-                        xytext=(12, -8), textcoords="offset points")
+            rong = col.endswith("|rong"); col = col.split("|")[0]
+            if rong:
+                ax.scatter(lat / 1000, rec, s=200, facecolors="white", edgecolors=col,
+                           linewidths=2.2, zorder=3)
+            else:
+                ax.scatter(lat / 1000, rec, s=220, color=col, zorder=3,
+                           edgecolors="white", linewidths=1.5)
+            dx, dy = next((v for k, v in OFF.items() if name.startswith(k)), (12, -24))
+            ax.annotate(f"{name}\n{lat/1000:.2f} ms | {rec:.4f}".replace(".", ","),
+                        (lat / 1000, rec), fontsize=8.5,
+                        xytext=(dx, dy), textcoords="offset points")
         ax.set_xlabel("Độ trễ đo trên ESP32-S3 (ms)")
         ax.set_ylabel("Độ nhạy mức sự kiện")
-        ax.set_xlim(0, 11.5); ax.set_ylim(0.90, 1.0)
+        ax.set_xlim(0, 10); ax.set_ylim(0.975, 0.998)
         ax.set_title("Biên đánh đổi: độ nhạy mức sự kiện theo độ trễ đo thật\n"
                      "Phương án ở góc trên bên trái là tốt nhất")
         fig.tight_layout(); fig.savefig(F / "h11_bien_danhdoi.png", dpi=160)

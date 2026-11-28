@@ -11,6 +11,15 @@ Khac biet chinh so voi ban truoc:
     kiem chung H2, khong dung de chon tham so.
 
     python run_cascade_v2.py --folds 23 --tier1 dscnn_nho
+
+Bo sung 17/11/2026 (ra soat so lieu):
+  - Moi vong ghi them ket qua "B1 chay lien tuc" DUNG mo hinh tang 2 cua
+    vong do (cung lan huan luyen, cung INT8), luu vao {tag}_b1lientuc.csv.
+    Day la moc so sanh dung cho "phan tang lam giam do nhay bao nhieu";
+    so voi B1 cua lan chay baseline (dau phay dong, lan huan luyen khac)
+    thi lan chenh giua cac lan huan luyen vao ket qua.
+  - Luu diem so tang 1 / tang 2 tren test cua tung vong vao {tag}_diemso.npz.
+  - Mac dinh them hau to --hau_to "_lan2" de KHONG ghi de ket qua cu.
 """
 import sys, time, argparse
 from pathlib import Path
@@ -37,6 +46,8 @@ ap.add_argument("--tier1", default="dscnn_nho",
                 choices=["nguong", "dscnn_nho", "dscnn"])
 ap.add_argument("--delta_s", type=float, default=1.0)
 ap.add_argument("--refractory_s", type=float, default=5.0)
+ap.add_argument("--hau_to", default="_lan2",
+                help="hau to ten tep ket qua, de khong ghi de lan chay cu")
 args = ap.parse_args()
 
 # Cac diem lam viec duoc KHOA truoc, dinh nghia bang do nhay tang 1
@@ -94,7 +105,8 @@ def op_for_target_sens(scores_val, y_val, target):
     return float(np.quantile(pos, 1.0 - target))
 
 
-rows, curve_rows, t0 = [], [], time.time()
+rows, curve_rows, b1_rows, t0 = [], [], [], time.time()
+diem_so = {}
 folds = list(loso_folds(subject, "SA"))[:args.folds]
 cost1 = arena1 = cost2 = arena2 = 0
 
@@ -157,6 +169,24 @@ for fi, (held, tr, te) in enumerate(folds, 1):
             "cost_avg": cost1 + cost2 * act, "cost_lientuc": cost2,
         })
 
+    # ---------- moc so sanh: B1 (tang 2 cua chinh vong nay) chay lien tuc ----------
+    pred_b1 = (p2_te >= args.thr2).astype(int)
+    wm = window_metrics(yte, pred_b1)
+    em = event_metrics_v2(yte, pred_b1, tid, wst, WIN, FS,
+                          args.delta_s, args.refractory_s)
+    b1_rows.append({
+        "fold": held, "activation_rate": 1.0,
+        "win_sens": wm["sensitivity"], "win_prec": wm["precision"],
+        "win_spec": wm["specificity"], "win_f1": wm["f1"],
+        **{k: em[k] for k in ["event_recall", "event_precision",
+                              "event_f1", "detected", "missed",
+                              "false_alarms", "recorded_hours",
+                              "fa_per_hour"]},
+    })
+    diem_so[f"{held}_tang1"] = np.asarray(s_te, dtype=np.float32)
+    diem_so[f"{held}_tang2"] = np.asarray(p2_te, dtype=np.float32)
+    diem_so[f"{held}_y"] = yte.astype(np.int8)
+
     # ---------- quet toan dai CHI de kiem chung H2 ----------
     grid = (np.arange(1.2, 6.0, 0.08) if args.tier1 == "nguong"
             else np.linspace(0.005, 0.95, 40))
@@ -177,8 +207,11 @@ for fi, (held, tr, te) in enumerate(folds, 1):
 res = pd.DataFrame(rows)
 curve = pd.DataFrame(curve_rows)
 Path("results").mkdir(exist_ok=True)
-tag = f"cascade_v2_{args.tier1}_f{args.folds}_s{args.seed}"
+tag = f"cascade_v2_{args.tier1}_f{args.folds}_s{args.seed}{args.hau_to}"
 res.to_csv(f"results/{tag}.csv", index=False, encoding="utf-8-sig")
+b1 = pd.DataFrame(b1_rows)
+b1.to_csv(f"results/{tag}_b1lientuc.csv", index=False, encoding="utf-8-sig")
+np.savez_compressed(f"results/{tag}_diemso.npz", **diem_so)
 curve.to_csv(f"results/{tag}_curve.csv", index=False, encoding="utf-8-sig")
 
 # ================= Tong hop =================
@@ -200,6 +233,24 @@ for _, r in g.iterrows():
           f"{r.tier1_sens_test:9.4f} {r.win_sens:9.4f} "
           f"{r.event_recall:10.4f} {r.event_precision:9.4f} "
           f"{r.fa_per_hour:8.2f} {giam:6.2f}x")
+
+bm = b1.mean(numeric_only=True)
+tot_det, tot_ev = int(b1.detected.sum()), int(b1.detected.sum() + b1.missed.sum())
+print("-" * 92)
+print(f"{'B1 lien tuc':>9} {100.0:9.1f}% {'-':>9} {bm.win_sens:9.4f} "
+      f"{bm.event_recall:10.4f} {bm.event_precision:9.4f} "
+      f"{bm.fa_per_hour:8.2f}  (cung lan huan luyen, INT8)")
+print(f"  B1 lien tuc: phat hien {tot_det}/{tot_ev} su kien, "
+      f"{int(b1.false_alarms.sum())} canh bao sai")
+for tgt in (0.98, 0.95, 0.99):
+    r = g[np.isclose(g.target_sens_val, tgt)]
+    if len(r):
+        r = r.iloc[0]
+        sub_ = res[np.isclose(res.target_sens_val, tgt)]
+        print(f"  Muc {tgt:.2f}: do nhay su kien giam "
+              f"{(bm.event_recall - r.event_recall)*100:.2f} diem so voi B1 lien tuc "
+              f"(bo sot them {int(sub_.missed.sum() - b1.missed.sum())} su kien), "
+              f"canh bao sai/gio {r.fa_per_hour - bm.fa_per_hour:+.2f}")
 
 # Chon diem khuyen nghi: muc tieu cao nhat van giu event recall >= 0.99
 MIN_RECALL = 0.95
@@ -230,4 +281,5 @@ print(f"\n  H2: {viol} / {len(c)} diem co do nhay he thong vuot do nhay tang 1")
 if viol == 0:
     print("    -> Dung nhu H2")
 
-print(f"\nDa luu results/{tag}.csv va _curve.csv ({time.time()-t0:.0f}s)")
+print(f"\nDa luu results/{tag}.csv, _curve.csv, _b1lientuc.csv, _diemso.npz "
+      f"({time.time()-t0:.0f}s)")

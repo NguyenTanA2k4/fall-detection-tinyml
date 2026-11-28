@@ -1,0 +1,35 @@
+banbury2021|Banbury C., Reddi V. J., Torelli P., Jeffries N., Kiraly C., Holleman J., Montino P., Kanter D., Warden P., Pau D., Thakker U., Torrini A., Cordaro J., Di Guglielmo G., Duarte J., Tran H., Tran N., Niu W., Xu X. (2021), "MLPerf Tiny Benchmark", *Proceedings of the Neural Information Processing Systems Track on Datasets and Benchmarks* 1.
+bourke2007|Bourke A. K., O'Brien J. V., Lyons G. M. (2007), "Evaluation of a threshold-based tri-axial accelerometer fall detection algorithm", *Gait & Posture* 26 (2), pp. 194-199.
+casilari2017|Casilari E., Santoyo-Ramón J. A., Cano-García J. M. (2017), "Analysis of public datasets for wearable fall detection systems", *Sensors* 17 (7), 1513.
+chollet2017|Chollet F. (2017), "Xception: Deep learning with depthwise separable convolutions", *Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)*, pp. 1251-1258.
+david2021|David R., Duke J., Jain A., Reddi V. J., Jeffries N., Li J., Kreeger N., Nappier I., Natraj M., Wang T., Warden P., Rhodes R. (2021), "TensorFlow Lite Micro: Embedded machine learning for TinyML systems", *Proceedings of Machine Learning and Systems* 3, pp. 800-811.
+duan2026|Luong-Cong Duan, Nguyen-Ngoc Minh, Truong-Cao Dung, Tran-T-Thuc Linh (2026), "Energy-efficient TinyML approach for wearable fall detection on edge devices using spatial-temporal deep learning", *International Journal of Technology* 17 (3), pp. 919-935, doi: 10.14716/ijtech.v17i3.8445.
+espidf|Espressif Systems (11-2026), ESP-IDF Programming Guide v5.3 — ESP32-S3, https://docs.espressif.com/projects/esp-idf/en/v5.3/esp32s3/
+espnn|Espressif Systems (11-2026), ESP-NN: Optimized neural network functions for Espressif chipsets, https://github.com/espressif/esp-nn
+esps3|Espressif Systems (11-2026), ESP32-S3 Series Datasheet, https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf
+han2015|Han S., Pool J., Tran J., Dally W. J. (2015), "Learning both weights and connections for efficient neural network", *Advances in Neural Information Processing Systems* 28, pp. 1135-1143.
+howard2017|Howard A. G., Zhu M., Chen B., Kalenichenko D., Wang W., Weyand T., Andreetto M., Adam H. (2017), "MobileNets: Efficient convolutional neural networks for mobile vision applications", *arXiv preprint* arXiv:1704.04861.
+igual2013|Igual R., Medrano C., Plaza I. (2013), "Challenges, issues and trends in fall detection systems", *BioMedical Engineering OnLine* 12, 66.
+invensense2013|InvenSense Inc. (2013), *MPU-6000 and MPU-6050 Register Map and Descriptions (RM-MPU-6000A-00), Revision 4.2*, InvenSense, Sunnyvale, CA, USA.
+invensense2013ps|InvenSense Inc. (2013), *MPU-6000 and MPU-6050 Product Specification (PS-MPU-6000A-00), Revision 3.4*, InvenSense, Sunnyvale, CA, USA.
+jacob2018|Jacob B., Kligys S., Chen B., Zhu M., Tang M., Howard A., Adam H., Kalenichenko D. (2018), "Quantization and training of neural networks for efficient integer-arithmetic-only inference", *Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)*, pp. 2704-2713.
+kingma2015|Kingma D. P., Ba J. (2015), "Adam: A method for stochastic optimization", *International Conference on Learning Representations (ICLR)*.
+kraft2020|Kraft D., Srinivasan K., Bieber G. (2020), "Deep learning based fall detection algorithms for embedded systems, smartwatches, and IoT devices using accelerometers", *Technologies* 8 (4), 72.
+krishnamoorthi2018|Krishnamoorthi R. (2018), "Quantizing deep convolutional networks for efficient inference: A whitepaper", *arXiv preprint* arXiv:1806.08342.
+li2017|Li H., Kadav A., Durdanovic I., Samet H., Graf H. P. (2017), "Pruning filters for efficient ConvNets", *International Conference on Learning Representations (ICLR)*.
+lin2020|Lin J., Chen W.-M., Lin Y., Cohn J., Gan C., Han S. (2020), "MCUNet: Tiny deep learning on IoT devices", *Advances in Neural Information Processing Systems* 33, pp. 11711-11722.
+malche2026|Malche T., Upadhyay G. M., Tharewal S., Balyan V., Mishra V. K., Gupta G., Soni P. K. (2026), "A wearable system for real-time fall detection on resource-constrained devices", *Future Internet* 18 (4), 211, doi: 10.3390/fi18040211.
+musci2021|Musci M., De Martini D., Blago N., Facchinetti T., Piastra M. (2021), "Online fall detection using recurrent neural networks on smart wearable devices", *IEEE Transactions on Emerging Topics in Computing* 9 (3), pp. 1276-1289.
+saeb2017|Saeb S., Lonini L., Jayaraman A., Mohr D. C., Kording K. P. (2017), "The need to approximate the use-case in clinical machine learning", *GigaScience* 6 (5), pp. 1-9.
+saleh2019|Saleh M., Le Bouquin Jeannès R. (2019), "Elderly fall detection using wearable sensors: A low cost highly accurate algorithm", *IEEE Sensors Journal* 19 (8), pp. 3156-3164.
+santos2019|Santos G. L., Endo P. T., Monteiro K. H. C., Rocha E. S., Silva I., Lynn T. (2019), "Accelerometer-based human fall detection using convolutional neural networks", *Sensors* 19 (7), 1644.
+sucerquia2017|Sucerquia A., López J. D., Vargas-Bonilla J. F. (2017), "SisFall: A fall and movement dataset", *Sensors* 17 (1), 198.
+ti2015|Texas Instruments (2015), *INA219 Zerø-Drift, Bidirectional Current/Power Monitor With I2C Interface (SBOS448G)*, Texas Instruments, Dallas, TX, USA.
+villa2026|Villa M., Casilari E. (2026), "The impact of the accelerometer sampling rate on the performance of machine and deep learning models in wearable fall-detection systems", *Sensors* 26 (1), 162, doi: 10.3390/s26010162.
+viola2001|Viola P., Jones M. (2001), "Rapid object detection using a boosted cascade of simple features", *Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)* 1, pp. 511-518.
+virtanen2020|Virtanen P., Gommers R., Oliphant T. E., et al. (2020), "SciPy 1.0: Fundamental algorithms for scientific computing in Python", *Nature Methods* 17 (3), pp. 261-272.
+warden2019|Warden P., Situnayake D. (2019), *TinyML: Machine Learning with TensorFlow Lite on Arduino and Ultra-Low-Power Microcontrollers*, O'Reilly Media, Sebastopol, CA, USA.
+who2026|World Health Organization (10-2026), Falls — Fact sheet, https://www.who.int/news-room/fact-sheets/detail/falls
+wilson1927|Wilson E. B. (1927), "Probable inference, the law of succession, and statistical inference", *Journal of the American Statistical Association* 22 (158), pp. 209-212.
+zhu2018|Zhu M., Gupta S. (2018), "To prune, or not to prune: Exploring the efficacy of pruning for model compression", *International Conference on Learning Representations (ICLR) Workshop*, arXiv:1710.01878.
+becker2012|Becker C., Schwickert L., Mellone S., Bagalà F., Chiari L., Helbostad J. L., Zijlstra W., Aminian K., Bourke A. K., Todd C. (2012), "Proposal for a multiphase fall model based on real-world fall recordings with body-fixed sensors", *Zeitschrift für Gerontologie und Geriatrie* 45 (8), pp. 707-715, doi: 10.1007/s00391-012-0403-6.

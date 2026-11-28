@@ -16,3 +16,6 @@ b2_doclap_ansi_c.txt         - B2 ban C thuan (RQ4)
 tang2_b1_espnn_kiemtra.txt   - B1 ESP-NN tren firmware moi (co vTaskDelay(1)
                                giua cac lan chay, ngoai vung tinh gio)
 Cau hinh ESP-NN goc luu o C:\esp\projects\fall_bench\sdkconfig.espnn.bak
+Do bo sung ngay 20/11/2026 (cung cau hinh 160 MHz, ESP-NN, -Og)
+tanso_bench.txt  - RQ1: B1/B2 o 10/20/25/50/100 Hz + tang loc, 11 mo hinh x 3 luot
+                   trong MOT lan nap (main.cc, CHE_DO_TANSO 1; mo hinh tu export_tanso.py)

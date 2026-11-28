@@ -1,0 +1,358 @@
+ MPU6050: ID 0x68 | dai do +-16 g (DUNG) | 200 Hz
+  CHE DO: B1 o 10 Hz chay moi cua so (khong tang loc)
+  B1 10 Hz         arena 25692 byte | dau vao scale 0.06865688 zp 6
+  Kiem chung B1 10 Hz         mong doi 0.9961 | thiet bi 0.9961 | DAT
+
+  Nguong B1 0.50 | thoi gian tro 5 s | 10 Hz, cua so 20 mau
+  Doi truc MPU -> SisFall: x -1, y -1, z +1
+  Cua so dau tien sau khoang 3.0 s. DUNG THANG, YEN de kiem tra huong deo.
+  Den: do = canh bao nga.
+  Bam nut BOOT ngay khi thuc hien mot cu nga mo phong de danh dau thoi diem.
+
+I (1610) main_task: Returned from app_main()
+I (1610) gpio: GPIO[0]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0
+[   5.3 s] dinh  1.11 g | tang1   -   | tang2 0.000 |  4.21 ms
+           trung binh x -0.03  y +0.01  z +1.11 g  -> neu dang dung thang thi y phai ~ -1 g: XEM LAI HUONG DEO
+[   6.3 s] dinh  1.11 g | tang1   -   | tang2 0.000 |  4.19 ms
+           trung binh x -0.03  y +0.01  z +1.11 g  -> neu dang dung thang thi y phai ~ -1 g: XEM LAI HUONG DEO
+[   7.2 s] dinh  1.11 g | tang1   -   | tang2 0.000 |  4.10 ms
+           trung binh x -0.03  y +0.01  z +1.11 g  -> neu dang dung thang thi y phai ~ -1 g: XEM LAI HUONG DEO
+[   8.2 s] dinh  1.11 g | tang1   -   | tang2 0.000 |  4.19 ms
+[   9.2 s] dinh  1.11 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  10.2 s] dinh  1.11 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  11.2 s] dinh  1.11 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  12.2 s] dinh  1.17 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  13.2 s] dinh  1.17 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  14.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  15.2 s] dinh  1.04 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  16.2 s] dinh  1.02 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  17.2 s] dinh  1.02 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  18.2 s] dinh  1.02 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  19.2 s] dinh  1.12 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  20.2 s] dinh  1.12 g | tang1   -   | tang2 0.000 |  4.17 ms
+[  21.2 s] dinh  1.04 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  22.2 s] dinh  1.03 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  23.2 s] dinh  1.02 g | tang1   -   | tang2 0.000 |  4.07 ms
+[  24.2 s] dinh  1.02 g | tang1   -   | tang2 0.000 |  4.17 ms
+[  25.2 s] dinh  1.20 g | tang1   -   | tang2 0.000 |  4.09 ms
+[  26.2 s] dinh  1.20 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  27.2 s] dinh  1.09 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  28.2 s] dinh  1.04 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  29.2 s] dinh  1.07 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  30.2 s] dinh  1.12 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  31.2 s] dinh  1.12 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  32.2 s] dinh  1.14 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  33.2 s] dinh  1.20 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  34.2 s] dinh  1.20 g | tang1   -   | tang2 0.000 |  4.18 ms
+
+----- 30 cua so | tan so lay mau do duoc 199.97 Hz | tran FIFO 0 | loi I2C 0 | mat cua so 0
+----- kich hoat tang 2: 30 (100.00 %) | canh bao: 0 | xu ly TB 4.13 ms, max 4.21 ms | doc FIFO max 1520 us
+
+[  35.2 s] dinh  1.02 g | tang1   -   | tang2 0.000 |  4.09 ms
+[  36.2 s] dinh  1.01 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  37.2 s] dinh  1.01 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  38.2 s] dinh  1.19 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  39.2 s] dinh  1.19 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  40.2 s] dinh  1.21 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  41.2 s] dinh  1.21 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  42.2 s] dinh  1.13 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  43.2 s] dinh  1.22 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  44.2 s] dinh  1.24 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  45.2 s] dinh  1.24 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  46.2 s] dinh  1.27 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  47.2 s] dinh  1.27 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  48.2 s] dinh  1.20 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  49.2 s] dinh  1.26 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  50.2 s] dinh  1.26 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  51.2 s] dinh  1.40 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  52.2 s] dinh  1.63 g | tang1   -   | tang2 0.000 |  4.29 ms
+[  53.2 s] dinh  1.63 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  54.2 s] dinh  1.64 g | tang1   -   | tang2 0.000 |  4.19 ms
+[  55.2 s] dinh  1.64 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  56.2 s] dinh  1.37 g | tang1   -   | tang2 0.000 |  4.17 ms
+[  57.2 s] dinh  1.27 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  58.2 s] dinh  1.23 g | tang1   -   | tang2 0.000 |  4.19 ms
+[  59.2 s] dinh  1.16 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  60.2 s] dinh  1.09 g | tang1   -   | tang2 0.000 |  4.17 ms
+[  61.2 s] dinh  1.19 g | tang1   -   | tang2 0.000 |  4.09 ms
+[  62.2 s] dinh  1.19 g | tang1   -   | tang2 0.000 |  4.28 ms
+[  63.2 s] dinh  1.15 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  64.2 s] dinh  1.11 g | tang1   -   | tang2 0.000 |  4.19 ms
+
+----- 60 cua so | tan so lay mau do duoc 200.00 Hz | tran FIFO 0 | loi I2C 0 | mat cua so 0
+----- kich hoat tang 2: 60 (100.00 %) | canh bao: 0 | xu ly TB 4.13 ms, max 4.29 ms | doc FIFO max 1632 us
+
+[  65.2 s] dinh  1.03 g | tang1   -   | tang2 0.000 |  4.09 ms
+[  66.2 s] dinh  1.04 g | tang1   -   | tang2 0.000 |  4.17 ms
+[  67.2 s] dinh  1.04 g | tang1   -   | tang2 0.000 |  4.09 ms
+[  68.2 s] dinh  1.11 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  69.2 s] dinh  1.34 g | tang1   -   | tang2 0.000 |  4.19 ms
+[  70.2 s] dinh  1.41 g | tang1   -   | tang2 0.000 |  4.28 ms
+[  71.2 s] dinh  1.58 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  72.2 s] dinh  1.73 g | tang1   -   | tang2 0.000 |  4.17 ms
+[  73.2 s] dinh  1.73 g | tang1   -   | tang2 0.000 |  4.20 ms
+[  74.2 s] dinh  1.47 g | tang1   -   | tang2 0.000 |  4.17 ms
+[  75.2 s] dinh  1.59 g | tang1   -   | tang2 0.039 |  4.19 ms
+[  76.2 s] dinh  1.60 g | tang1   -   | tang2 0.000 |  4.30 ms
+[  77.2 s] dinh  1.60 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  78.2 s] dinh  1.59 g | tang1   -   | tang2 0.000 |  4.18 ms
+[  79.2 s] dinh  1.86 g | tang1   -   | tang2 0.008 |  4.18 ms
+[  80.2 s] dinh  1.86 g | tang1   -   | tang2 0.008 |  4.30 ms
+[  81.2 s] dinh  1.47 g | tang1   -   | tang2 0.000 |  4.19 ms
+[  82.2 s] dinh  1.80 g | tang1   -   | tang2 0.008 |  4.29 ms
+[  83.2 s] dinh  1.80 g | tang1   -   | tang2 0.000 |  4.19 ms
+[  84.2 s] dinh  1.66 g | tang1   -   | tang2 0.000 |  4.29 ms
+[  85.2 s] dinh  1.52 g | tang1   -   | tang2 0.000 |  4.20 ms
+[  86.2 s] dinh  1.44 g | tang1   -   | tang2 0.000 |  4.29 ms
+[  87.2 s] dinh  1.44 g | tang1   -   | tang2 0.000 |  4.09 ms
+[  88.2 s] dinh  1.53 g | tang1   -   | tang2 0.000 |  4.29 ms
+[  89.2 s] dinh  1.67 g | tang1   -   | tang2 0.000 |  4.08 ms
+[  90.2 s] dinh  1.72 g | tang1   -   | tang2 0.000 |  4.28 ms
+[  91.2 s] dinh  1.86 g | tang1   -   | tang2 0.008 |  4.18 ms
+[  92.2 s] dinh  1.89 g | tang1   -   | tang2 0.902 |  4.30 ms   >>> CANH BAO NGA #1 <<<
+[  93.2 s] dinh  1.89 g | tang1   -   | tang2 0.000 |  4.10 ms
+[  94.2 s] dinh  1.82 g | tang1   -   | tang2 0.004 |  4.29 ms
+
+----- 90 cua so | tan so lay mau do duoc 200.01 Hz | tran FIFO 0 | loi I2C 0 | mat cua so 0
+----- kich hoat tang 2: 90 (100.00 %) | canh bao: 1 | xu ly TB 4.16 ms, max 4.30 ms | doc FIFO max 1632 us
+
+[  95.2 s] dinh  1.82 g | tang1   -   | tang2 0.000 |  4.20 ms
+[  96.2 s] dinh  1.77 g | tang1   -   | tang2 0.000 |  4.75 ms
+[  97.2 s] dinh  1.77 g | tang1   -   | tang2 0.000 |  4.11 ms
+[  98.2 s] dinh  1.66 g | tang1   -   | tang2 0.004 |  4.30 ms
+[  99.2 s] dinh  1.66 g | tang1   -   | tang2 0.000 |  4.09 ms
+[ 100.2 s] dinh  1.39 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 101.2 s] dinh  1.25 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 102.2 s] dinh  1.25 g | tang1   -   | tang2 0.000 |  4.28 ms
+[ 103.2 s] dinh  1.21 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 104.2 s] dinh  1.30 g | tang1   -   | tang2 0.000 |  4.28 ms
+[ 105.2 s] dinh  1.41 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 106.2 s] dinh  1.41 g | tang1   -   | tang2 0.000 |  4.28 ms
+[ 107.2 s] dinh  1.29 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 108.2 s] dinh  1.33 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 109.2 s] dinh  1.46 g | tang1   -   | tang2 0.004 |  4.18 ms
+[ 110.2 s] dinh  1.71 g | tang1   -   | tang2 0.000 |  4.30 ms
+[ 111.2 s] dinh  1.71 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 112.2 s] dinh  1.49 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 113.2 s] dinh  1.49 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 114.2 s] dinh  1.32 g | tang1   -   | tang2 0.000 |  4.28 ms
+[ 115.2 s] dinh  1.47 g | tang1   -   | tang2 0.262 |  4.18 ms
+[ 116.2 s] dinh  1.49 g | tang1   -   | tang2 0.000 |  4.30 ms
+[ 117.2 s] dinh  1.60 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 118.2 s] dinh  1.60 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 119.2 s] dinh  1.56 g | tang1   -   | tang2 0.004 |  4.18 ms
+[ 120.2 s] dinh  1.56 g | tang1   -   | tang2 0.004 |  4.30 ms
+[ 121.2 s] dinh  1.82 g | tang1   -   | tang2 0.000 |  4.20 ms
+[ 122.2 s] dinh  1.82 g | tang1   -   | tang2 0.609 |  4.30 ms   >>> CANH BAO NGA #2 <<<
+[ 123.2 s] dinh  1.51 g | tang1   -   | tang2 0.000 |  4.10 ms
+[ 124.2 s] dinh  1.31 g | tang1   -   | tang2 0.000 |  4.18 ms
+
+----- 120 cua so | tan so lay mau do duoc 200.02 Hz | tran FIFO 0 | loi I2C 0 | mat cua so 0
+----- kich hoat tang 2: 120 (100.00 %) | canh bao: 2 | xu ly TB 4.17 ms, max 4.75 ms | doc FIFO max 1632 us
+
+[ 125.2 s] dinh  1.31 g | tang1   -   | tang2 0.000 |  4.09 ms
+[ 126.2 s] dinh  1.26 g | tang1   -   | tang2 0.000 |  4.64 ms
+[ 127.2 s] dinh  1.26 g | tang1   -   | tang2 0.000 |  4.10 ms
+[ 128.2 s] dinh  1.12 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 129.2 s] dinh  1.09 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 130.2 s] dinh  1.04 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 131.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 132.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 133.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 134.2 s] dinh  1.07 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 135.2 s] dinh  1.09 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 136.2 s] dinh  1.09 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 137.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 138.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 139.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 140.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 141.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 142.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 143.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 144.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 145.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 146.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 147.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 148.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 149.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 150.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 151.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 152.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 153.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 154.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+
+----- 150 cua so | tan so lay mau do duoc 200.02 Hz | tran FIFO 0 | loi I2C 0 | mat cua so 0
+----- kich hoat tang 2: 150 (100.00 %) | canh bao: 2 | xu ly TB 4.16 ms, max 4.75 ms | doc FIFO max 1632 us
+
+[ 155.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.09 ms
+[ 156.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 157.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 158.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 159.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 160.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 161.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.09 ms
+[ 162.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 163.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 164.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 165.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 166.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 167.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 168.2 s] dinh  1.07 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 169.2 s] dinh  1.07 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 170.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 171.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 172.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 173.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 174.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 175.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 176.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 177.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 178.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 179.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 180.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 181.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 182.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 183.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 184.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+
+----- 180 cua so | tan so lay mau do duoc 200.02 Hz | tran FIFO 0 | loi I2C 0 | mat cua so 0
+----- kich hoat tang 2: 180 (100.00 %) | canh bao: 2 | xu ly TB 4.16 ms, max 4.75 ms | doc FIFO max 1632 us
+
+[ 185.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.09 ms
+[ 186.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 187.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 188.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 189.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 190.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 191.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 192.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 193.2 s] dinh  1.16 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 194.2 s] dinh  1.31 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 195.2 s] dinh  1.31 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 196.2 s] dinh  1.22 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 197.2 s] dinh  1.09 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 198.2 s] dinh  1.11 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 199.2 s] dinh  1.11 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 200.2 s] dinh  1.10 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 201.2 s] dinh  1.10 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 202.2 s] dinh  1.36 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 203.2 s] dinh  1.36 g | tang1   -   | tang2 0.000 |  4.19 ms
+[ 204.2 s] dinh  1.13 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 205.2 s] dinh  1.11 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 206.2 s] dinh  1.14 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 207.2 s] dinh  1.38 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 208.2 s] dinh  1.38 g | tang1   -   | tang2 0.000 |  4.18 ms
+           ### MOC #1 (nut BOOT) luc 207.8 s ###
+[ 209.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.09 ms
+[ 210.2 s] dinh  1.13 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 211.2 s] dinh  1.52 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 212.2 s] dinh  1.52 g | tang1   -   | tang2 0.000 |  4.29 ms
+[ 213.2 s] dinh  1.52 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 214.2 s] dinh  1.52 g | tang1   -   | tang2 0.000 |  4.30 ms
+
+----- 210 cua so | tan so lay mau do duoc 200.02 Hz | tran FIFO 0 | loi I2C 0 | mat cua so 0
+----- kich hoat tang 2: 210 (100.00 %) | canh bao: 2 | xu ly TB 4.16 ms, max 4.75 ms | doc FIFO max 1632 us
+
+[ 215.2 s] dinh  1.31 g | tang1   -   | tang2 0.000 |  4.21 ms
+[ 216.2 s] dinh  1.44 g | tang1   -   | tang2 0.000 |  4.29 ms
+[ 217.2 s] dinh  1.44 g | tang1   -   | tang2 0.000 |  4.09 ms
+           ### MOC #2 (nut BOOT) luc 216.4 s ###
+[ 218.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.20 ms
+[ 219.2 s] dinh  1.07 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 220.2 s] dinh  1.10 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 221.2 s] dinh  1.10 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 222.2 s] dinh  1.10 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 223.2 s] dinh  1.10 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 224.2 s] dinh  1.10 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 225.2 s] dinh  1.09 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 226.2 s] dinh  1.09 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 227.2 s] dinh  1.09 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 228.2 s] dinh  1.09 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 229.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 230.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 231.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 232.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 233.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 234.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 235.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 236.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 237.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 238.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 239.2 s] dinh  1.09 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 240.2 s] dinh  1.09 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 241.2 s] dinh  1.09 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 242.2 s] dinh  1.12 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 243.2 s] dinh  1.13 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 244.2 s] dinh  1.13 g | tang1   -   | tang2 0.000 |  4.18 ms
+
+----- 240 cua so | tan so lay mau do duoc 200.02 Hz | tran FIFO 0 | loi I2C 0 | mat cua so 0
+----- kich hoat tang 2: 240 (100.00 %) | canh bao: 2 | xu ly TB 4.15 ms, max 4.75 ms | doc FIFO max 1632 us
+
+[ 245.2 s] dinh  1.29 g | tang1   -   | tang2 0.000 |  4.09 ms
+[ 246.2 s] dinh  1.29 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 247.2 s] dinh  1.20 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 248.2 s] dinh  1.20 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 249.2 s] dinh  1.17 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 250.2 s] dinh  1.29 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 251.2 s] dinh  1.29 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 252.2 s] dinh  1.14 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 253.2 s] dinh  1.18 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 254.2 s] dinh  1.33 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 255.2 s] dinh  1.33 g | tang1   -   | tang2 0.004 |  4.19 ms
+[ 256.2 s] dinh  1.17 g | tang1   -   | tang2 0.000 |  4.19 ms
+[ 257.2 s] dinh  1.34 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 258.2 s] dinh  1.34 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 259.2 s] dinh  1.21 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 260.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 261.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 262.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 263.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 264.2 s] dinh  1.74 g | tang1   -   | tang2 0.000 |  4.17 ms
+[ 265.2 s] dinh  1.74 g | tang1   -   | tang2 0.000 |  4.09 ms
+[ 266.2 s] dinh  1.63 g | tang1   -   | tang2 0.000 |  4.17 ms
+[ 267.2 s] dinh  1.63 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 268.2 s] dinh  1.46 g | tang1   -   | tang2 0.000 |  4.19 ms
+[ 269.2 s] dinh  1.18 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 270.2 s] dinh  1.72 g | tang1   -   | tang2 0.000 |  4.17 ms
+[ 271.2 s] dinh  1.72 g | tang1   -   | tang2 0.000 |  4.09 ms
+[ 272.2 s] dinh  1.54 g | tang1   -   | tang2 0.000 |  4.28 ms
+[ 273.2 s] dinh  1.54 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 274.2 s] dinh  1.47 g | tang1   -   | tang2 0.000 |  4.18 ms
+
+----- 270 cua so | tan so lay mau do duoc 200.02 Hz | tran FIFO 0 | loi I2C 0 | mat cua so 0
+----- kich hoat tang 2: 270 (100.00 %) | canh bao: 2 | xu ly TB 4.15 ms, max 4.75 ms | doc FIFO max 1632 us
+
+[ 275.2 s] dinh  1.59 g | tang1   -   | tang2 0.000 |  4.09 ms
+[ 276.2 s] dinh  1.59 g | tang1   -   | tang2 0.004 |  4.29 ms
+[ 277.2 s] dinh  1.52 g | tang1   -   | tang2 0.004 |  4.20 ms
+[ 278.2 s] dinh  1.52 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 279.2 s] dinh  1.32 g | tang1   -   | tang2 0.766 |  4.20 ms   >>> CANH BAO NGA #3 <<<
+[ 280.2 s] dinh  1.28 g | tang1   -   | tang2 0.000 |  4.20 ms
+[ 281.2 s] dinh  1.17 g | tang1   -   | tang2 0.000 |  4.07 ms
+[ 282.2 s] dinh  1.02 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 283.2 s] dinh  1.01 g | tang1   -   | tang2 0.000 |  4.54 ms
+[ 284.2 s] dinh  1.01 g | tang1   -   | tang2 0.000 |  4.20 ms
+[ 285.2 s] dinh  1.09 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 286.2 s] dinh  1.17 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 287.2 s] dinh  1.34 g | tang1   -   | tang2 0.000 |  4.08 ms
+           ### MOC #3 (nut BOOT) luc 286.9 s ###
+[ 288.2 s] dinh  1.34 g | tang1   -   | tang2 0.836 |  4.31 ms   >>> CANH BAO NGA #4 <<<
+[ 289.2 s] dinh  1.19 g | tang1   -   | tang2 0.000 |  4.10 ms
+[ 290.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 291.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 292.2 s] dinh  1.08 g | tang1   -   | tang2 0.000 |  4.65 ms
+[ 293.2 s] dinh  1.07 g | tang1   -   | tang2 0.000 |  4.09 ms
+[ 294.2 s] dinh  1.07 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 295.2 s] dinh  1.07 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 296.2 s] dinh  1.07 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 297.2 s] dinh  1.07 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 298.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 299.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 300.2 s] dinh  1.07 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 301.2 s] dinh  1.07 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 302.2 s] dinh  1.07 g | tang1   -   | tang2 0.000 |  4.18 ms
+[ 303.2 s] dinh  1.07 g | tang1   -   | tang2 0.000 |  4.08 ms
+[ 304.2 s] dinh  1.06 g | tang1   -   | tang2 0.000 |  4.18 ms
+
+----- 300 cua so | tan so lay mau do duoc 200.02 Hz | tran FIFO 0 | loi I2C 0 | mat cua so 0
+----- kich hoat tang 2: 300 (100.00 %) | canh bao: 4 | xu ly TB 4.16 ms, max 4.75 ms | doc FIFO max 1632 us
